@@ -147,21 +147,38 @@ class _FormPointScreenState extends State<FormPointScreen> {
                 border: Border.all(color: Colors.grey[400]!),
               ),
               child: _imagePath != null && _imagePath!.isNotEmpty
-                  ? ClipRRect(
-                      borderRadius: BorderRadius.circular(12),
-                      child: ImageService.buildImage(
-                        _imagePath!,
-                        fit: BoxFit.cover,
-                      ),
+                  ? Stack(
+                      fit: StackFit.expand,
+                      children: [
+                        ClipRRect(
+                          borderRadius: BorderRadius.circular(12),
+                          child: ImageService.buildImage(
+                            _imagePath!,
+                            fit: BoxFit.cover,
+                          ),
+                        ),
+                        // Small overlay icon to indicate tap-to-change
+                        Positioned(
+                          right: 8,
+                          bottom: 8,
+                          child: Material(
+                            color: Colors.black54,
+                            shape: const CircleBorder(),
+                            child: Padding(
+                              padding: const EdgeInsets.all(8),
+                              child: Icon(Icons.edit,
+                                  size: 20, color: Colors.white),
+                            ),
+                          ),
+                        ),
+                      ],
                     )
                   : Column(
                       mainAxisAlignment: MainAxisAlignment.center,
+                      mainAxisSize: MainAxisSize.min,
                       children: [
                         Icon(Icons.add_photo_alternate,
                             size: 48, color: Colors.grey[500]),
-                        const SizedBox(height: 8),
-                        Text(l10n.pickImage,
-                            style: TextStyle(color: Colors.grey[600])),
                       ],
                     ),
             ),

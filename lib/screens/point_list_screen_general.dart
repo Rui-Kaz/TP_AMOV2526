@@ -191,58 +191,54 @@ class _PointListScreenGeneralState extends State<PointListScreenGeneral> {
 
                               return GestureDetector(
                                 onLongPress: () => _onLongPress(index),
-                                onTap: () {
-                                  if (_longPressedIndex != null) {
-                                    _resetLongPress();
-                                  }
-                                },
-                                child: AnimatedContainer(
-                                  duration: const Duration(milliseconds: 300),
-                                  curve: Curves.easeInOut,
-                                  transform: Matrix4.translationValues(
-                                    isLongPressed ? 56.0 : 0.0, 0, 0,
-                                  ),
-                                  child: Stack(
-                                    clipBehavior: Clip.none,
-                                    children: [
-                                      if (isLongPressed)
-                                        Positioned(
-                                          left: -54,
-                                          top: 0,
-                                          bottom: 0,
-                                          child: Container(
-                                            width: 48,
-                                            decoration: BoxDecoration(
-                                              color: Colors.white,
-                                              borderRadius:
-                                                  BorderRadius.circular(12),
-                                              boxShadow: [
-                                                BoxShadow(
-                                                  color: Colors.black
-                                                      .withValues(alpha: 0.15),
-                                                  blurRadius: 6,
-                                                  offset:
-                                                      const Offset(-2, 0),
-                                                ),
-                                              ],
-                                            ),
-                                            child: Column(
-                                              mainAxisAlignment:
-                                                  MainAxisAlignment.center,
-                                              children: [
-                                                Material(
-                                                  color: Colors.transparent,
-                                                  child: InkWell(
-                                                    borderRadius:
-                                                        BorderRadius.circular(
-                                                            20),
-                                                    onTap: () async {
+                                child: Row(
+                                  children: [
+                                    // Action icons — animated width
+                                    AnimatedContainer(
+                                      duration:
+                                          const Duration(milliseconds: 300),
+                                      curve: Curves.easeInOut,
+                                      width: isLongPressed ? 52.0 : 0.0,
+                                      child: isLongPressed
+                                          ? Container(
+                                              width: 48,
+                                              margin:
+                                                  const EdgeInsets.only(right: 4),
+                                              decoration: BoxDecoration(
+                                                color: Colors.white,
+                                                borderRadius:
+                                                    BorderRadius.circular(12),
+                                                boxShadow: [
+                                                  BoxShadow(
+                                                    color: Colors.black
+                                                        .withValues(
+                                                            alpha: 0.15),
+                                                    blurRadius: 6,
+                                                    offset: const Offset(
+                                                        -2, 0),
+                                                  ),
+                                                ],
+                                              ),
+                                              child: Column(
+                                                mainAxisAlignment:
+                                                    MainAxisAlignment.center,
+                                                mainAxisSize: MainAxisSize.min,
+                                                children: [
+                                                  IconButton(
+                                                    icon: const Icon(
+                                                        Icons.edit,
+                                                        color: Colors.blue,
+                                                        size: 22),
+                                                    padding:
+                                                        const EdgeInsets.all(8),
+                                                    constraints:
+                                                        const BoxConstraints(),
+                                                    onPressed: () async {
                                                       setState(() =>
                                                           _longPressedIndex =
                                                               null);
                                                       final result =
-                                                          await Navigator
-                                                              .push(
+                                                          await Navigator.push(
                                                         context,
                                                         MaterialPageRoute(
                                                           builder: (_) =>
@@ -255,41 +251,29 @@ class _PointListScreenGeneralState extends State<PointListScreenGeneral> {
                                                         await _loadPoints();
                                                       }
                                                     },
-                                                    child: const Padding(
-                                                      padding:
-                                                          EdgeInsets.all(8),
-                                                      child: Icon(Icons.edit,
-                                                          color: Colors.blue,
-                                                          size: 24),
-                                                    ),
                                                   ),
-                                                ),
-                                                const SizedBox(height: 8),
-                                                Material(
-                                                  color: Colors.transparent,
-                                                  child: InkWell(
-                                                    borderRadius:
-                                                        BorderRadius.circular(
-                                                            20),
-                                                    onTap: () =>
+                                                  const SizedBox(height: 4),
+                                                  IconButton(
+                                                    icon: const Icon(
+                                                        Icons.delete,
+                                                        color: Colors.red,
+                                                        size: 22),
+                                                    padding:
+                                                        const EdgeInsets.all(8),
+                                                    constraints:
+                                                        const BoxConstraints(),
+                                                    onPressed: () =>
                                                         _deletePoint(point),
-                                                    child: const Padding(
-                                                      padding:
-                                                          EdgeInsets.all(8),
-                                                      child: Icon(
-                                                          Icons.delete,
-                                                          color: Colors.red,
-                                                          size: 24),
-                                                    ),
                                                   ),
-                                                ),
-                                              ],
-                                            ),
-                                          ),
-                                        ),
+                                                ],
+                                              ),
+                                            )
+                                          : const SizedBox.shrink(),
+                                    ),
 
-                                      // Card
-                                      Card(
+                                    // Card — takes remaining space
+                                    Expanded(
+                                      child: Card(
                                         elevation: 1,
                                         child: ListTile(
                                           contentPadding: EdgeInsets.all(
@@ -338,8 +322,8 @@ class _PointListScreenGeneralState extends State<PointListScreenGeneral> {
                                           },
                                         ),
                                       ),
-                                    ],
-                                  ),
+                                    ),
+                                  ],
                                 ),
                               );
                             },

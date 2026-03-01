@@ -1,6 +1,5 @@
 import 'dart:convert';
 import 'package:flutter/foundation.dart';
-import 'package:connectivity_plus/connectivity_plus.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import '../services/weather_service.dart';
 
@@ -40,28 +39,35 @@ class WeatherProvider extends ChangeNotifier {
   Future<void> fetchWeather(int ipmaId, {bool force = false}) async {
     // Skip if we already have fresh data for today (unless forced)
     if (!force && _hasFreshDataForToday(ipmaId)) {
+      debugPrint('[Weather] Already have fresh data for today (id=$ipmaId). Skipping.');
       return;
     }
 
-    // If IPMA ID changed, try loading cache first (no flicker)
-    if (_currentIpmaId != ipmaId) {
+    // If IPMA ID changed or first load, try loading cache first (no flicker)
+    if (_currentIpmaId != ipmaId || _weatherData == null) {
       final cached = await _loadFromCache(ipmaId);
       if (cached != null) {
+        final cacheDay = (cached['date'] as String?)?.substring(0, 10);
+        final isTodayCache = cacheDay == _todayStr();
+
         _weatherData = cached['data'];
-        _isFromCache = true;
-        _cacheDate = cached['date'];
         _currentIpmaId = ipmaId;
 
-        // Check if cache is from today — if so, we're done
-        final cacheDay = (cached['date'] as String?)?.substring(0, 10);
-        if (cacheDay == _todayStr()) {
+        if (isTodayCache) {
+          // Cache is from today — valid data, NOT considered offline
+          _isFromCache = false;
+          _cacheDate = null;
           _lastFetchDate = _todayStr();
           _error = null;
           _isLoading = false;
+          debugPrint('[Weather] Loaded today\'s cache for id=$ipmaId. No fetch needed.');
           notifyListeners();
           return;
         }
-        // Cache is stale but show it while we fetch
+        // Cache is stale — show it while we try to fetch fresh data, mark as offline
+        _isFromCache = true;
+        _cacheDate = cached['date'];
+        debugPrint('[Weather] Loaded stale cache for id=$ipmaId (from $cacheDay). Will try API.');
         notifyListeners();
       }
     }
@@ -75,29 +81,29 @@ class WeatherProvider extends ChangeNotifier {
     }
 
     try {
-      final connectivityResult = await Connectivity().checkConnectivity();
-      final hasInternet = !connectivityResult.contains(ConnectivityResult.none);
+      // Attempt API call directly — this is the most reliable way to check
+      // if we actually have internet (connectivity_plus only checks interface,
+      // not real internet access).
+      try {
+        debugPrint('[Weather] Fetching from IPMA API for id=$ipmaId ...');
+        final freshData = await _weatherService.getWeather(ipmaId);
+        _weatherData = freshData;
+        _isFromCache = false;
+        _cacheDate = null;
+        _lastFetchDate = _todayStr();
+        _error = null;
 
-      if (hasInternet) {
-        try {
-          final freshData = await _weatherService.getWeather(ipmaId);
-          _weatherData = freshData;
-          _isFromCache = false;
-          _cacheDate = null;
-          _lastFetchDate = _todayStr();
-          _error = null;
+        await _saveToCache(ipmaId, freshData);
 
-          await _saveToCache(ipmaId, freshData);
-
-          _isLoading = false;
-          notifyListeners();
-          return;
-        } catch (e) {
-          debugPrint('API failed, trying cache: $e');
-        }
+        _isLoading = false;
+        debugPrint('[Weather] API success for id=$ipmaId. Temperature: ${freshData.temperature}°C');
+        notifyListeners();
+        return;
+      } catch (e) {
+        debugPrint('[Weather] API failed for id=$ipmaId: $e');
       }
 
-      // Offline or API failed — use cache if we don't already have data
+      // API failed (no internet, timeout, server error, etc.) — use cache
       if (_weatherData == null) {
         final cached = await _loadFromCache(ipmaId);
         if (cached != null) {
@@ -105,17 +111,22 @@ class WeatherProvider extends ChangeNotifier {
           _isFromCache = true;
           _cacheDate = cached['date'];
           _error = null;
+          debugPrint('[Weather] Fallback to cache for id=$ipmaId.');
         } else {
           _error = 'no_internet_no_cache';
+          debugPrint('[Weather] No cache available for id=$ipmaId. No internet, no data.');
         }
-      } else if (!_isFromCache) {
-        // We had API data from a previous session — mark it as still valid
+      } else {
+        // We already had data loaded (stale cache) — keep showing it as offline
+        _isFromCache = true;
         _error = null;
+        debugPrint('[Weather] Keeping stale cache data for id=$ipmaId.');
       }
 
       _isLoading = false;
       notifyListeners();
     } catch (e) {
+      debugPrint('[Weather] Unexpected error for id=$ipmaId: $e');
       _error = e.toString();
       _isLoading = false;
       notifyListeners();

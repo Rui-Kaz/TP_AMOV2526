@@ -29,15 +29,16 @@ class _AboutScreenState extends State<AboutScreen> {
     final l10n = AppLocalizations.of(context)!;
     final Uri emailUri = Uri(
       scheme: 'mailto',
-      path: 'guia.turistico.pt@example.com',
-      query: Uri.encodeFull(
-        'subject=${l10n.emailSubject}&body=${l10n.emailBody}',
-      ),
+      path: 'rui.casaca@gmail.com',
+      queryParameters: {
+        'subject': l10n.emailSubject,
+        'body': l10n.emailBody,
+      },
     );
 
-    if (await canLaunchUrl(emailUri)) {
+    try {
       await launchUrl(emailUri);
-    } else {
+    } catch (e) {
       if (mounted) {
         ScaffoldMessenger.of(context).showSnackBar(
           const SnackBar(content: Text('Não foi possível abrir o email.')),
@@ -143,7 +144,7 @@ class _AboutScreenState extends State<AboutScreen> {
               ),
               const SizedBox(height: 4),
               Text(
-                '${l10n.author}: Estudante ISEC',
+                '${l10n.author}: Developer',
                 style: TextStyle(
                   fontSize: 14,
                   color: Colors.grey[500],

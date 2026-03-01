@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:convert';
 import 'package:flutter/material.dart';
 import 'package:http/http.dart' as http;
@@ -9,15 +10,28 @@ class WeatherService {
     final String url = 'https://api.ipma.pt/open-data/forecast/meteorology/cities/daily/$cityId.json';
 
     try {
-      final http.Response response = await http.get(Uri.parse(url));
+      final http.Response response = await http.get(
+        Uri.parse(url),
+      ).timeout(const Duration(seconds: 10));
 
       if (response.statusCode == 200) {
         final data = json.decode(response.body);
-        final previsaoHoje = data['data'][0];
+        final List<dynamic> forecasts = data['data'];
+
+        if (forecasts.isEmpty) {
+          throw Exception('Sem previsões disponíveis');
+        }
+
+        // Find today's forecast (or use the first one if today is not present)
+        final todayStr = _todayStr();
+        final previsaoHoje = forecasts.firstWhere(
+          (f) => f['forecastDate'] == todayStr,
+          orElse: () => forecasts[0],
+        );
 
         return WeatherData(
-          temperature: previsaoHoje['tMax'].toString(),
-          weatherCode: previsaoHoje['idWeatherType'],
+          temperature: previsaoHoje['tMax']?.toString() ?? '--',
+          weatherCode: previsaoHoje['idWeatherType'] ?? 0,
         );
       } else {
         throw Exception('Erro no servidor: ${response.statusCode}');
@@ -25,6 +39,11 @@ class WeatherService {
     } catch (e) {
       throw Exception('Erro ao obter meteorologia: $e');
     }
+  }
+
+  static String _todayStr() {
+    final now = DateTime.now();
+    return '${now.year}-${now.month.toString().padLeft(2, '0')}-${now.day.toString().padLeft(2, '0')}';
   }
 
   // Metodo auxiliar para obter o ícone do tempo

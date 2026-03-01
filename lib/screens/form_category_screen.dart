@@ -194,9 +194,11 @@ class _FormCategoryScreenState extends State<FormCategoryScreen> {
               borderRadius: BorderRadius.circular(12),
               border: Border.all(color: Colors.grey[400]!),
             ),
-            child: Column(
-              mainAxisAlignment: MainAxisAlignment.center,
-              children: [
+            child: SingleChildScrollView(
+              child: Column(
+                mainAxisAlignment: MainAxisAlignment.center,
+                mainAxisSize: MainAxisSize.min,
+                children: [
                 if (_useCustomIcon && _iconImagePath != null)
                   ClipRRect(
                     borderRadius: BorderRadius.circular(8),
@@ -213,25 +215,50 @@ class _FormCategoryScreenState extends State<FormCategoryScreen> {
                     color: Colors.blueAccent,
                   ),
                 const SizedBox(height: 12),
-                Row(
-                  mainAxisAlignment: MainAxisAlignment.center,
+                Wrap(
+                  alignment: WrapAlignment.center,
+                  spacing: 12,
                   children: [
-                    OutlinedButton.icon(
-                      onPressed: _showIconPicker,
-                      icon: const Icon(Icons.grid_view, size: 18),
-                      label: Text(l10n.materialIcon),
+                    Tooltip(
+                      message: l10n.materialIcon,
+                      child: Material(
+                        color: Colors.white,
+                        shape: const CircleBorder(),
+                        elevation: 2,
+                        child: InkWell(
+                          customBorder: const CircleBorder(),
+                          onTap: _showIconPicker,
+                          child: Padding(
+                            padding: const EdgeInsets.all(10),
+                            child: Icon(Icons.grid_view,
+                                size: 24, color: Colors.blueAccent),
+                          ),
+                        ),
+                      ),
                     ),
-                    const SizedBox(width: 8),
-                    OutlinedButton.icon(
-                      onPressed: _pickIconImage,
-                      icon: const Icon(Icons.image, size: 18),
-                      label: Text(l10n.customImage),
+                    Tooltip(
+                      message: l10n.customImage,
+                      child: Material(
+                        color: Colors.white,
+                        shape: const CircleBorder(),
+                        elevation: 2,
+                        child: InkWell(
+                          customBorder: const CircleBorder(),
+                          onTap: _pickIconImage,
+                          child: Padding(
+                            padding: const EdgeInsets.all(10),
+                            child: Icon(Icons.add_photo_alternate,
+                                size: 24, color: Colors.blueAccent),
+                          ),
+                        ),
+                      ),
                     ),
                   ],
                 ),
               ],
+              ),
             ),
-          );
+           );
 
           final formFields = SingleChildScrollView(
             padding: const EdgeInsets.all(16),

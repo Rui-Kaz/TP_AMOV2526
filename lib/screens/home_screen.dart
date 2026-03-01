@@ -182,26 +182,6 @@ class _HomeScreenState extends State<HomeScreen> {
                 },
               ),
 
-              // About button (subtle, top right)
-              Positioned(
-                top: isLandscape ? 12 : 40,
-                right: 12,
-                child: SafeArea(
-                  child: IconButton(
-                    icon: const Icon(Icons.info_outline, color: Colors.white, size: 26),
-                    onPressed: () {
-                      Navigator.push(
-                        context,
-                        MaterialPageRoute(builder: (_) => const AboutScreen()),
-                      );
-                    },
-                    style: IconButton.styleFrom(
-                      backgroundColor: Colors.black38,
-                      shape: const CircleBorder(),
-                    ),
-                  ),
-                ),
-              ),
 
               // Title
               Positioned(
@@ -343,6 +323,25 @@ class _HomeScreenState extends State<HomeScreen> {
                                       ],
                                     ],
                                   ),
+                  ),
+                ),
+              ),
+
+              // About button (subtle, top right — last in Stack so it's on top)
+              Positioned(
+                top: MediaQuery.of(context).padding.top + 8,
+                right: 12,
+                child: IconButton(
+                  icon: const Icon(Icons.info_outline, color: Colors.white, size: 26),
+                  onPressed: () {
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(builder: (_) => const AboutScreen()),
+                    );
+                  },
+                  style: IconButton.styleFrom(
+                    backgroundColor: Colors.black38,
+                    shape: const CircleBorder(),
                   ),
                 ),
               ),
