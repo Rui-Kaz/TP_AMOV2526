@@ -1,0 +1,382 @@
+{
+  "districtName": "Aveiro",
+  "districtId": 1,
+  "categories": [
+    {
+      "name": "Aveiro",
+      "icon": "restaurant",
+      "points": [
+        {
+          "id": 101,
+          "name": "Forneria",
+          "short_description": "Restaurante de referência em Aveiro.",
+          "description": "Localizado na cidade de Aveiro, conhecido pela sua qualidade gastronómica.",
+          "image": "imagens/aveiro/forneria.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "Preço médio",
+          "location": "Aveiro"
+        },
+        {
+          "id": 102,
+          "name": "Subenshi",
+          "short_description": "Sushi de alta qualidade em Aveiro.",
+          "description": "Um dos espaços de sushi mais conceituados da região de Aveiro.",
+          "image": "imagens/aveiro/subenshi.jpg",
+          "schedule": "Sob reserva",
+          "average_price": "30-40 EUR",
+          "location": "Aveiro"
+        },
+        {
+          "id": 103,
+          "name": "Pizzarte",
+          "short_description": "Pizzaria icónica no centro de Aveiro.",
+          "description": "Espaço muito popular e com ambiente característico no centro da cidade.",
+          "image": "imagens/aveiro/pizzarte.jpg",
+          "schedule": "Diário",
+          "average_price": "15-20 EUR",
+          "location": "Aveiro"
+        },
+        {
+          "id": 104,
+          "name": "O Garfo",
+          "short_description": "Restaurante focado em refeições diárias.",
+          "description": "Excelente opção para almoços rápidos com menu de diárias.",
+          "image": "imagens/aveiro/garfo.jpg",
+          "schedule": "Almoços",
+          "average_price": "Económico",
+          "location": "Aveiro"
+        },
+        {
+          "id": 105,
+          "name": "Bella Vista",
+          "short_description": "Diárias baratas em Aveiro.",
+          "description": "Restaurante conhecido pelos seus preços acessíveis nas refeições diárias.",
+          "image": "imagens/aveiro/bella_vista.jpg",
+          "schedule": "Almoços",
+          "average_price": "Económico",
+          "location": "Aveiro"
+        },
+        {
+          "id": 106,
+          "name": "O Abílio",
+          "short_description": "Churrasqueira tradicional.",
+          "description": "Especialista em grelhados na cidade de Aveiro.",
+          "image": "imagens/aveiro/abilio.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "15 EUR",
+          "location": "Aveiro"
+        },
+        {
+          "id": 107,
+          "name": "Saladas Mais",
+          "short_description": "Vegetariano barato e bom.",
+          "description": "Opção saudável e económica para quem procura refeições vegetarianas em Aveiro.",
+          "image": "imagens/aveiro/saladas_mais.jpg",
+          "schedule": "Almoços",
+          "average_price": "Económico",
+          "location": "Aveiro"
+        },
+        {
+          "id": 108,
+          "name": "Espeto do Sul",
+          "short_description": "Rodízio de carnes, chinês e sushi.",
+          "description": "Espaço variado que combina rodízio brasileiro com opções de cozinha asiática.",
+          "image": "imagens/aveiro/espeto_sul.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "20 EUR",
+          "location": "Aveiro"
+        },
+        {
+          "id": 109,
+          "name": "Haru",
+          "short_description": "Bom sushi e em conta.",
+          "description": "Restaurante de sushi com boa relação qualidade-preço, disponível também em formato rodízio.",
+          "image": "imagens/aveiro/haru.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "18 EUR",
+          "location": "Aveiro"
+        },
+        {
+          "id": 110,
+          "name": "Matsuri",
+          "short_description": "Sushi de qualidade superior.",
+          "description": "Bom sushi em Aveiro, embora com um valor mais elevado (puxadito).",
+          "image": "imagens/aveiro/matsuri.jpg",
+          "schedule": "Sob consulta",
+          "average_price": "30 EUR",
+          "location": "Aveiro"
+        },
+        {
+          "id": 111,
+          "name": "Zico",
+          "short_description": "Boas diárias no centro de Aveiro.",
+          "description": "Localizado no centro, ideal para almoços diários com pratos típicos.",
+          "image": "imagens/aveiro/zico.jpg",
+          "schedule": "Almoços",
+          "average_price": "Económico",
+          "location": "Aveiro Centro"
+        },
+        {
+          "id": 112,
+          "name": "Bentos Beach Garden",
+          "short_description": "Hambúrgueres e brunches junto ao farol.",
+          "description": "Localizado na Gafanha da Nazaré (Barra). Bons brunches e hambúrgueres num ambiente agradável junto ao mar.",
+          "image": "imagens/aveiro/bentos_beach.jpg",
+          "schedule": "Manhã até Noite",
+          "average_price": "15-20 EUR",
+          "location": "Gafanha da Nazaré / Praia da Barra"
+        },
+        {
+          "id": 113,
+          "name": "Maré",
+          "short_description": "Risotos, carnes maturadas e peixe.",
+          "description": "Restaurante focado em produtos de qualidade superior localizado em Vagos.",
+          "image": "imagens/aveiro/mare.jpg",
+          "schedule": "Sob reserva",
+          "average_price": "30 EUR",
+          "location": "Vagos"
+        },
+        {
+          "id": 114,
+          "name": "Ei Burger",
+          "short_description": "Hamburgueria brutal na Praia da Vagueira.",
+          "description": "Destaque para a qualidade e tamanho dos hambúrgueres junto à costa.",
+          "image": "imagens/aveiro/ei_burger.jpg",
+          "schedule": "Sazonal / Jantar",
+          "average_price": "15 EUR",
+          "location": "Praia da Vagueira, Vagos"
+        },
+        {
+          "id": 115,
+          "name": "Sabores da Grelha",
+          "short_description": "Steakhouse com destaque para o T-Bone.",
+          "description": "Restaurante e steakhouse em Mira, conhecido pelo naco de bife T-bone de topo.",
+          "image": "imagens/aveiro/sabores_grelha.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "25 EUR",
+          "location": "Mira"
+        },
+        {
+          "id": 116,
+          "name": "Dois Postos",
+          "short_description": "Tasca típica na Estrada Nacional.",
+          "description": "Tasca junto à nacional em Águeda onde se come muito bem.",
+          "image": "imagens/aveiro/dois_postos.jpg",
+          "schedule": "Almoços",
+          "average_price": "Económico",
+          "location": "Águeda"
+        },
+        {
+          "id": 117,
+          "name": "O Escondidinho - Barcouço",
+          "short_description": "Famoso pelas boas costuletas.",
+          "description": "Localizado em Barcouço (Mealhada), é uma referência regional para carnes grelhadas.",
+          "image": "imagens/aveiro/escondidinho_barcouco.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "15-20 EUR",
+          "location": "Barcouço, Mealhada"
+        },
+        {
+          "id": 118,
+          "name": "D. Pedro / Pedro dos Leitões",
+          "short_description": "O clássico Leitão da Mealhada.",
+          "description": "Um dos restaurantes mais antigos e famosos para comer o tradicional leitão assado na Mealhada.",
+          "image": "imagens/aveiro/pedro_leitoes.jpg",
+          "schedule": "Diário",
+          "average_price": "25-30 EUR",
+          "location": "Mealhada"
+        },
+        {
+          "id": 119,
+          "name": "Meta dos Leitões",
+          "short_description": "Leitão assado de referência.",
+          "description": "Outra paragem obrigatória para os apreciadores de leitão na Mealhada.",
+          "image": "imagens/aveiro/meta_leitoes.jpg",
+          "schedule": "Diário",
+          "average_price": "25 EUR",
+          "location": "Mealhada"
+        },
+        {
+          "id": 120,
+          "name": "Nova Casa dos Leitões",
+          "short_description": "Excelente leitão em Aguim.",
+          "description": "Referenciado como tendo um leitão excelente. Nota: preço ligeiramente mais elevado (puxadito).",
+          "image": "imagens/aveiro/nova_casa_leitoes.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "30 EUR",
+          "location": "Aguim (Anadia) / Águeda"
+        },
+        {
+          "id": 121,
+          "name": "Dom Ferraz",
+          "short_description": "Conceito terra e mar na Curia.",
+          "description": "Bom restaurante que combina pratos de carne e peixe num ambiente agradável na Curia.",
+          "image": "imagens/aveiro/dom_ferraz.jpg",
+          "schedule": "Sob consulta",
+          "average_price": "25 EUR",
+          "location": "Curia, Anadia"
+        },
+        {
+          "id": 122,
+          "name": "Pompeu",
+          "short_description": "Bom churrasco na Malaposta.",
+          "description": "Conhecido pela qualidade dos seus grelhados na zona da Malaposta.",
+          "image": "imagens/aveiro/pompeu.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "15-20 EUR",
+          "location": "Malaposta, Anadia"
+        },
+        {
+          "id": 123,
+          "name": "José do Ver",
+          "short_description": "Famoso pelo bom bacalhau.",
+          "description": "Localizado em Escariz, é uma paragem recomendada para quem aprecia bacalhau.",
+          "image": "imagens/aveiro/jose_do_ver.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "20 EUR",
+          "location": "Escariz, Santa Maria da Feira"
+        },
+        {
+          "id": 124,
+          "name": "Casa Mia",
+          "short_description": "Pizzaria e massas de qualidade.",
+          "description": "Excelente opção para comida italiana em Santa Maria da Feira.",
+          "image": "imagens/aveiro/casa_mia.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "15 EUR",
+          "location": "Santa Maria da Feira"
+        },
+        {
+          "id": 125,
+          "name": "Feirense",
+          "short_description": "Refeições diárias locais.",
+          "description": "Focado em servir almoços rápidos e diárias aos habitantes e visitantes da cidade.",
+          "image": "imagens/aveiro/feirense.jpg",
+          "schedule": "Almoços",
+          "average_price": "Económico",
+          "location": "Santa Maria da Feira"
+        },
+        {
+          "id": 126,
+          "name": "Ferniela d'Ruz",
+          "short_description": "Pizzaria no forno a lenha.",
+          "description": "Autênticas pizzas feitas no forno a lenha tradicional.",
+          "image": "imagens/aveiro/ferniela.jpg",
+          "schedule": "Jantar",
+          "average_price": "15 EUR",
+          "location": "Santa Maria da Feira"
+        },
+        {
+          "id": 127,
+          "name": "Sabores do Wok",
+          "short_description": "Rodízio de sushi em São João da Madeira.",
+          "description": "Especialista em cozinha asiática com opção de rodízio.",
+          "image": "imagens/aveiro/sabores_wok.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "18 EUR",
+          "location": "São João da Madeira"
+        },
+        {
+          "id": 128,
+          "name": "El Pata Negra",
+          "short_description": "Especialista em carnes maturadas.",
+          "description": "Localizado em Ul, é conhecido pela excelência e maturação das suas carnes.",
+          "image": "imagens/aveiro/pata_negra.jpg",
+          "schedule": "Sob reserva",
+          "average_price": "35 EUR",
+          "location": "Ul, Oliveira de Azeméis"
+        },
+        {
+          "id": 129,
+          "name": "Taberna do Pica",
+          "short_description": "Taberna tradicional.",
+          "description": "Espaço típico localizado em Cucujães com foco em petiscos e pratos tradicionais.",
+          "image": "imagens/aveiro/taberna_pica.jpg",
+          "schedule": "Sob consulta",
+          "average_price": "15 EUR",
+          "location": "Cucujães"
+        },
+        {
+          "id": 130,
+          "name": "Casa Américo",
+          "short_description": "Peixe bom e barato em Espinho.",
+          "description": "Uma das melhores opções de Espinho para peixe fresco com excelente custo-benefício.",
+          "image": "imagens/aveiro/casa_americo.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "15 EUR",
+          "location": "Espinho"
+        },
+        {
+          "id": 131,
+          "name": "Avenida 8",
+          "short_description": "Cozinha de qualidade superior em Espinho.",
+          "description": "Come-se muito bem, embora o preço seja mais elevado (puxadito).",
+          "image": "imagens/aveiro/avenida_8.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "35 EUR",
+          "location": "Espinho"
+        },
+        {
+          "id": 140,
+          "name": "Restaurante Dona Amélia",
+          "short_description": "Entrecosto de referência em Bairros.",
+          "description": "Localizado em Bairros, é muito conhecido pela qualidade do seu entrecosto. Nota: Considerado um restaurante de preço elevado (muito caro).",
+          "image": "imagens/aveiro/dona_amelia_paiva.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "Puxado",
+          "location": "Bairros, Castelo de Paiva"
+        },
+        {
+          "id": 141,
+          "name": "Adega do Sporting (Chamiças)",
+          "short_description": "Diárias baratas e petiscos tradicionais.",
+          "description": "Excelente opção para diárias económicas. Destaque para as iscas de bacalhau e as rabanadas.",
+          "image": "imagens/aveiro/adega_sporting.jpg",
+          "schedule": "Almoços",
+          "average_price": "Económico",
+          "location": "Chamiças, Castelo de Paiva"
+        },
+        {
+          "id": 142,
+          "name": "Espaço Z",
+          "short_description": "Variedade e boas diárias.",
+          "description": "Oferece um menu variado de diárias com destaque para a posta, o bacalhau e também pizza.",
+          "image": "imagens/aveiro/espaco_z.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "15 EUR",
+          "location": "Castelo de Paiva"
+        },
+        {
+          "id": 143,
+          "name": "Restaurante S. Pedro",
+          "short_description": "Boas diárias locais.",
+          "description": "Restaurante focado em servir almoços de diária com boa qualidade.",
+          "image": "imagens/aveiro/s_pedro_paiva.jpg",
+          "schedule": "Almoços",
+          "average_price": "Económico",
+          "location": "Castelo de Paiva"
+        },
+        {
+          "id": 144,
+          "name": "Geraldo",
+          "short_description": "Vitela assada no forno.",
+          "description": "Conhecido pelas suas boas diárias, com especial destaque para a vitela assada no forno.",
+          "image": "imagens/aveiro/geraldo_paiva.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "15-20 EUR",
+          "location": "Castelo de Paiva"
+        },
+        {
+          "id": 145,
+          "name": "Churrasqueira Ideal",
+          "short_description": "Opção em conta para grelhados.",
+          "description": "Churrasqueira com preços acessíveis e serviço focado em grelhados.",
+          "image": "imagens/aveiro/churrasqueira_ideal.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "Económico",
+          "location": "Castelo de Paiva"
+        }
+      ]
+    }
+  ]
+}

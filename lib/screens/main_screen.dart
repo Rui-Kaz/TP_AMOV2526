@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../l10n/app_localizations.dart';
 
 import 'categoria_screen.dart';
 import 'favorites_screen.dart';
@@ -12,16 +13,13 @@ class MainScreen extends StatefulWidget {
 }
 
 class _MainScreenState extends State<MainScreen> {
-  int _selectedIndex = 0; // Controla qual o separador ativo
+  int _selectedIndex = 0;
 
-  // Remove o 'final' e a lista imediata para inicializar no initState
   late List<Widget> _screens;
 
   @override
   void initState() {
     super.initState();
-    // Inicializa a lista aqui.
-    // Passa uma função (callback) para a HomeScreen que chama o _onItemTapped
     _screens = [
       HomeScreen(onVerCategorias: () => _onItemTapped(1)),
       const CategoriaScreen(),
@@ -31,12 +29,14 @@ class _MainScreenState extends State<MainScreen> {
 
   void _onItemTapped(int index) {
     setState(() {
-      _selectedIndex = index; // Atualiza o estado e reconstrói o ecrã
+      _selectedIndex = index;
     });
   }
 
   @override
   Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context)!;
+
     return Scaffold(
       body: AnimatedSwitcher(
         duration: const Duration(milliseconds: 800),
@@ -53,12 +53,12 @@ class _MainScreenState extends State<MainScreen> {
         ),
       ),
       bottomNavigationBar: BottomNavigationBar(
-        items: const <BottomNavigationBarItem>[
-          BottomNavigationBarItem(icon: Icon(Icons.home), label: 'Home'),
-          BottomNavigationBarItem(icon: Icon(Icons.list), label: 'Categorias'),
+        items: <BottomNavigationBarItem>[
+          BottomNavigationBarItem(icon: const Icon(Icons.home), label: l10n.home),
+          BottomNavigationBarItem(icon: const Icon(Icons.list), label: l10n.categories),
           BottomNavigationBarItem(
-            icon: Icon(Icons.favorite),
-            label: 'Favoritos',
+            icon: const Icon(Icons.favorite),
+            label: l10n.favorites,
           ),
         ],
         currentIndex: _selectedIndex,

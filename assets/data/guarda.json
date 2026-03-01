@@ -1,0 +1,62 @@
+{
+  "districtName": "Guarda",
+  "districtId": 9,
+  "categories": [
+    {
+      "name": "Guarda - Serra e Cidade",
+      "icon": "landscape",
+      "points": [
+        {
+          "id": 9001,
+          "name": "O Caçador",
+          "short_description": "Restaurante de referência na Guarda.",
+          "description": "Localizado na cidade da Guarda, é conhecido pela sua cozinha regional e ambiente acolhedor.",
+          "image": "imagens/guarda/cacador.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "20-25 EUR",
+          "location": "Guarda"
+        },
+        {
+          "id": 9002,
+          "name": "Portugália de Almirante Reis",
+          "short_description": "Opção de restauração na cidade.",
+          "description": "Estabelecimento referenciado na cidade da Guarda para refeições variadas.",
+          "image": "imagens/guarda/portugalia.jpg",
+          "schedule": "Sob consulta",
+          "average_price": "Preço médio",
+          "location": "Guarda"
+        },
+        {
+          "id": 9003,
+          "name": "Regional do Cabrito",
+          "short_description": "Especialista em cabrito assado.",
+          "description": "Restaurante focado na gastronomia serrana, com destaque para o cabrito.",
+          "image": "imagens/guarda/regional_cabrito.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "25 EUR",
+          "location": "Guarda"
+        },
+        {
+          "id": 9004,
+          "name": "O Vicente (Loriga)",
+          "short_description": "Comida de topo com vista fenomenal.",
+          "description": "Localizado em Loriga (Seia). Oferece uma gastronomia de excelência e uma vista deslumbrante sobre a serra. Nota: O preço é mais elevado (puxadito).",
+          "image": "imagens/guarda/vicente_loriga.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "30-35 EUR",
+          "location": "Loriga, Seia"
+        },
+        {
+          "id": 9005,
+          "name": "Soadro do Zêzere",
+          "short_description": "Cozinha de qualidade em Valhelhas.",
+          "description": "Localizado em Valhelhas (Guarda). É referenciado pela boa qualidade da comida. Nota: Tem um custo mais elevado.",
+          "image": "imagens/guarda/soadro_zezere.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "30 EUR",
+          "location": "Valhelhas, Guarda"
+        }
+      ]
+    }
+  ]
+}

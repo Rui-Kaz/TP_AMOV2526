@@ -1,0 +1,122 @@
+{
+  "districtName": "Beja",
+  "districtId": 2,
+  "categories": [
+    {
+      "name": "Beja - Vila Nova de Milfontes e Almograve",
+      "icon": "restaurant",
+      "points": [
+        {
+          "id": 2001,
+          "name": "Pizza la Sicilienne",
+          "short_description": "Pizzaria de elevada qualidade.",
+          "description": "Referenciada como uma pizzaria muito boa em Vila Nova de Milfontes.",
+          "image": "imagens/beja/sicilienne.jpg",
+          "schedule": "Jantar",
+          "average_price": "15-20 EUR",
+          "location": "Vila Nova de Milfontes"
+        },
+        {
+          "id": 2002,
+          "name": "Oasis",
+          "short_description": "Especialista em cataplana e açorda.",
+          "description": "Excelente opção para provar pratos típicos como a cataplana ou a açorda alentejana.",
+          "image": "imagens/beja/oasis.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "25 EUR",
+          "location": "Vila Nova de Milfontes"
+        },
+        {
+          "id": 2003,
+          "name": "Tasco do Largo",
+          "short_description": "Referência histórica para bacalhau.",
+          "description": "Conhecido antigamente pela qualidade do seu bacalhau.",
+          "image": "imagens/beja/tasco_largo.jpg",
+          "schedule": "Sob consulta",
+          "average_price": "20 EUR",
+          "location": "Vila Nova de Milfontes"
+        },
+        {
+          "id": 2004,
+          "name": "Pastelaria Mabi",
+          "short_description": "Bolas de Berlim obrigatórias.",
+          "description": "Paragem obrigatória. Dica de especialista: se as bolas de Berlim não tiverem o corte com o creme, não são frescas e não valem a pena.",
+          "image": "imagens/beja/mabi.jpg",
+          "schedule": "08h00 a 20h00",
+          "average_price": "Económico",
+          "location": "Vila Nova de Milfontes"
+        },
+        {
+          "id": 2005,
+          "name": "Pátio Alentejano",
+          "short_description": "Peixe fresco e bom atendimento.",
+          "description": "Destaque para o peixe fresco e a hospitalidade. Recomenda-se reservar antes.",
+          "image": "imagens/beja/patio_alentejano.jpg",
+          "schedule": "Almoço e Jantar (Reserva)",
+          "average_price": "25-30 EUR",
+          "location": "Vila Nova de Milfontes"
+        },
+        {
+          "id": 2006,
+          "name": "Churrasqueira A Económica",
+          "short_description": "Churrasco bom e barato.",
+          "description": "Opção acessível para grelhados em Vila Nova de Milfontes.",
+          "image": "imagens/beja/churrasqueira_economica.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "12 EUR",
+          "location": "Vila Nova de Milfontes"
+        },
+        {
+          "id": 2007,
+          "name": "Casa da Isa",
+          "short_description": "Boas diárias em Almograve.",
+          "description": "Restaurante focado em refeições diárias de qualidade na zona de Almograve.",
+          "image": "imagens/beja/casa_isa.jpg",
+          "schedule": "Almoços",
+          "average_price": "Económico",
+          "location": "Almograve"
+        },
+        {
+          "id": 2101,
+          "name": "Gelataria San Pietro",
+          "short_description": "Gelataria artesanal e creparia.",
+          "description": "Espaço muito bem servido com gelados artesanais e crepes de qualidade.",
+          "image": "imagens/beja/san_pietro.jpg",
+          "schedule": "Tarde e Noite",
+          "average_price": "8 EUR",
+          "location": "Vila Nova de Milfontes"
+        },
+        {
+          "id": 2102,
+          "name": "Supermercado Silva",
+          "short_description": "Supermercado com melhor preço e variedade.",
+          "description": "Referenciado como a opção mais barata e completa para compras na vila.",
+          "image": "imagens/beja/super_silva.jpg",
+          "schedule": "Horário comercial",
+          "average_price": "Compras",
+          "location": "Vila Nova de Milfontes"
+        },
+        {
+          "id": 2103,
+          "name": "Loja Indiana (Carril)",
+          "short_description": "O melhor carril Hot Madras.",
+          "description": "Localizada junto ao campo de futebol. O carril Hot Madras (aprox. 8.50€/kg) é descrito como divinal.",
+          "image": "imagens/beja/loja_indiana.jpg",
+          "schedule": "Horário comercial",
+          "average_price": "8.50 EUR/kg",
+          "location": "Vila Nova de Milfontes"
+        },
+        {
+          "id": 2104,
+          "name": "Retratos por Sumariva",
+          "short_description": "Arte e retratos junto ao castelo.",
+          "description": "Artista localizado junto ao Forte de São Clemente. Retratos a preto e branco (20€) ou a cores (40€). Um trabalho fantástico.",
+          "image": "imagens/beja/sumariva.jpg",
+          "schedule": "Diário (Exterior)",
+          "average_price": "20-40 EUR",
+          "location": "Forte de São Clemente"
+        }
+      ]
+    }
+  ]
+}

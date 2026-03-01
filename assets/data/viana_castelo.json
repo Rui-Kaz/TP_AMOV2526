@@ -1,0 +1,62 @@
+{
+  "districtName": "Viana do Castelo",
+  "districtId": 16,
+  "categories": [
+    {
+      "name": "Viana do Castelo e Alto Minho",
+      "icon": "restaurant",
+      "points": [
+        {
+          "id": 1601,
+          "name": "Tasca do Necas",
+          "short_description": "Boa tasca tradicional em Viana.",
+          "description": "Espaço típico em Viana do Castelo, referenciado pela sua autenticidade e qualidade de tasca.",
+          "image": "imagens/viana/tasca_necas.jpg",
+          "schedule": "Sob consulta",
+          "average_price": "Económico",
+          "location": "Viana do Castelo"
+        },
+        {
+          "id": 1602,
+          "name": "Restaurante Jardim",
+          "short_description": "Especialista em bife em Melgaço.",
+          "description": "Localizado em Penso (Melgaço), é conhecido pela qualidade superior dos seus bifes.",
+          "image": "imagens/viana/restaurante_jardim.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "20-25 EUR",
+          "location": "Penso, Melgaço"
+        },
+        {
+          "id": 1603,
+          "name": "Restaurante Floresta",
+          "short_description": "Cozinha tradicional junto ao chafariz.",
+          "description": "Localizado no centro de Arcos de Valdevez, junto ao chafariz, é uma referência de cozinha regional.",
+          "image": "imagens/viana/floresta_arcos.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "15-20 EUR",
+          "location": "Arcos de Valdevez"
+        },
+        {
+          "id": 1604,
+          "name": "O Braseiro",
+          "short_description": "Bom naco de vitela.",
+          "description": "Restaurante em Arcos de Valdevez focado em grelhados, com destaque para o naco de vitela.",
+          "image": "imagens/viana/braseiro_arcos.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "20 EUR",
+          "location": "Arcos de Valdevez"
+        },
+        {
+          "id": 1605,
+          "name": "O Tasco (Ponte da Barca)",
+          "short_description": "Ponto de paragem no Gerês/Barca.",
+          "description": "Referenciado como um local de qualidade para petiscar ou jantar na zona de Ponte da Barca.",
+          "image": "imagens/viana/tasco_barca.jpg",
+          "schedule": "Sob consulta",
+          "average_price": "15-20 EUR",
+          "location": "Ponte da Barca"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "districtName": "Porto",
+  "districtId": 13,
+  "categories": [
+    {
+      "name": "Porto",
+      "icon": "restaurant",
+      "points": [
+        {
+          "id": 1301,
+          "name": "O Charco",
+          "short_description": "Especialista em francesinhas em Rio Tinto.",
+          "description": "Local de referência em Rio Tinto para quem procura boas francesinhas.",
+          "image": "imagens/porto/charco.jpg",
+          "schedule": "Sob consulta",
+          "average_price": "Preço médio",
+          "location": "Rio Tinto"
+        },
+        {
+          "id": 1302,
+          "name": "A Cozinha do Cruzeiro",
+          "short_description": "Comida tradicional de excelente custo-benefício.",
+          "description": "Destaque para a Vitela à colher (a carne desfaz-se), tripas e cozido à portuguesa.",
+          "image": "imagens/porto/cozinha_cruzeiro.jpg",
+          "schedule": "Almoços e jantares",
+          "average_price": "8 EUR",
+          "location": "Rio Tinto"
+        },
+        {
+          "id": 1303,
+          "name": "Cervejaria Europa",
+          "short_description": "Francesinhas de qualidade em Rio Tinto.",
+          "description": "Cervejaria conhecida pela sua francesinha de boa qualidade.",
+          "image": "imagens/porto/cervejaria_europa.jpg",
+          "schedule": "Sob consulta",
+          "average_price": "Preço médio",
+          "location": "Rio Tinto"
+        },
+        {
+          "id": 1304,
+          "name": "Mugata",
+          "short_description": "Refeições diárias económicas em Gaia.",
+          "description": "Localizado no centro de Gaia, ideal para refeições rápidas e baratas.",
+          "image": "imagens/porto/mugata.jpg",
+          "schedule": "Diárias",
+          "average_price": "5 EUR",
+          "location": "Centro Gaia"
+        },
+        {
+          "id": 1305,
+          "name": "Hamburgueria Borges Burger",
+          "short_description": "Hambúrgueres artesanais de qualidade.",
+          "description": "Localizado no centro de Gaia, focado em bons hambúrgueres.",
+          "image": "imagens/porto/borges_burger.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "12 EUR",
+          "location": "Centro Gaia"
+        },
+        {
+          "id": 1306,
+          "name": "Meia Banana e Brasa",
+          "short_description": "Francesinha típica em Gaia.",
+          "description": "Restaurante focado em grelhados e na sua francesinha característica.",
+          "image": "imagens/porto/meia_banana.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "15 EUR",
+          "location": "Vila Nova de Gaia"
+        },
+        {
+          "id": 1307,
+          "name": "Grelha do Areinho",
+          "short_description": "Churrasqueira económica e diárias.",
+          "description": "Local barato com boas opções de diárias em Gaia.",
+          "image": "imagens/porto/grelha_areinho.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "Económico",
+          "location": "Vila Nova de Gaia"
+        },
+        {
+          "id": 1308,
+          "name": "Tapas Café",
+          "short_description": "Francesinha em forno de lenha.",
+          "description": "Famoso pela sua francesinha feita no forno, uma das referências de Gaia.",
+          "image": "imagens/porto/tapas_cafe.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "15-20 EUR",
+          "location": "Vila Nova de Gaia"
+        },
+        {
+          "id": 1309,
+          "name": "Grelhados do Candal",
+          "short_description": "Churrasqueira farta e barata.",
+          "description": "Churrasqueira de topo, muito bem servida e com preços acessíveis.",
+          "image": "imagens/porto/grelhados_candal.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "Económico",
+          "location": "Vila Nova de Gaia"
+        },
+        {
+          "id": 1310,
+          "name": "Distinto / Distintos",
+          "short_description": "Especialista em francesinha folhada em Lousada.",
+          "description": "Restaurante conhecido pela sua francesinha folhada de alta qualidade.",
+          "image": "imagens/porto/distinto_lousada.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "15 EUR",
+          "location": "Lousada"
+        },
+        {
+          "id": 1311,
+          "name": "Pitarisca",
+          "short_description": "Referência para cabrito assado.",
+          "description": "Restaurante em Lousada conhecido pela qualidade do seu cabrito.",
+          "image": "imagens/porto/pitarisca.jpg",
+          "schedule": "Sob consulta / Fim de semana",
+          "average_price": "20-25 EUR",
+          "location": "Lousada"
+        },
+        {
+          "id": 1312,
+          "name": "Restaurante Malheiro",
+          "short_description": "Cozinha tradicional na Maia.",
+          "description": "Um dos clássicos da restauração na Maia.",
+          "image": "imagens/porto/malheiro_maia.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "20 EUR",
+          "location": "Maia"
+        },
+        {
+          "id": 1313,
+          "name": "Restaurante Fernando",
+          "short_description": "Ponto de referência gastronómico na Maia.",
+          "description": "Restaurante com tradição na cidade da Maia.",
+          "image": "imagens/porto/fernando_maia.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "20 EUR",
+          "location": "Maia"
+        },
+        {
+          "id": 1314,
+          "name": "Real Burger",
+          "short_description": "Hambúrgueres artesanais na Maia.",
+          "description": "Hamburgueria moderna localizada na Maia.",
+          "image": "imagens/porto/real_burger.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "12 EUR",
+          "location": "Maia"
+        },
+        {
+          "id": 1315,
+          "name": "Os Eusébios",
+          "short_description": "Francesinha de topo na zona litoral norte.",
+          "description": "Considerada por muitos como a melhor francesinha na zona de Vila do Conde e Póvoa de Varzim.",
+          "image": "imagens/porto/eusebios.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "15 EUR",
+          "location": "Vila do Conde / Póvoa de Varzim"
+        },
+        {
+          "id": 1316,
+          "name": "Casa Viúva",
+          "short_description": "Comida tradicional a bons preços no Porto.",
+          "description": "Excelente opção para quem procura cozinha tradicional portuguesa na cidade do Porto sem pagar excessivamente.",
+          "image": "imagens/porto/casa_viuva.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "15 EUR",
+          "location": "Porto (Cidade)"
+        },
+        {
+          "id": 1317,
+          "name": "Casa da Horta",
+          "short_description": "Associação cultural com restaurante vegetariano.",
+          "description": "Bom restaurante vegetariano com preços acessíveis, localizado no coração do Porto.",
+          "image": "imagens/porto/casa_horta.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "10-12 EUR",
+          "location": "Porto (Cidade)"
+        },
+        {
+          "id": 1318,
+          "name": "Yuko Tavern",
+          "short_description": "Francesinha de alta qualidade e ambiente rústico.",
+          "description": "Uma das francesinhas mais conceituadas do Porto, servida num ambiente acolhedor.",
+          "image": "imagens/porto/yuko.jpg",
+          "schedule": "Sob reserva",
+          "average_price": "20 EUR",
+          "location": "Porto (Cidade)"
+        },
+        {
+          "id": 1319,
+          "name": "Restaurante Santiago / Plano B",
+          "short_description": "Clássico das francesinhas no Porto.",
+          "description": "Um dos locais mais icónicos e premiados para comer francesinha no Porto.",
+          "image": "imagens/porto/santiago.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "15 EUR",
+          "location": "Porto (Cidade)"
+        },
+        {
+          "id": 1320,
+          "name": "Francesinha da Pita",
+          "short_description": "A referência das francesinhas em Valongo.",
+          "description": "Famoso pelas suas generosas francesinhas na zona de Valongo.",
+          "image": "imagens/porto/pita_valongo.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "15 EUR",
+          "location": "Valongo"
+        },
+        {
+          "id": 1321,
+          "name": "Portaló",
+          "short_description": "Boa churrasqueira com preços equilibrados.",
+          "description": "Excelente opção de grelhados em Matosinhos.",
+          "image": "imagens/porto/portalo.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "15 EUR",
+          "location": "Matosinhos"
+        },
+        {
+          "id": 1322,
+          "name": "Requinte",
+          "short_description": "Francesinha de referência em Matosinhos.",
+          "description": "Localizado em Matosinhos, é muito procurado pela qualidade do seu molho de francesinha.",
+          "image": "imagens/porto/requinte.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "15 EUR",
+          "location": "Matosinhos"
+        }
+      ]
+    }
+  ]
+}

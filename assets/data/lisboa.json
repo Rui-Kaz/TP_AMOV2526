@@ -1,0 +1,164 @@
+{
+  "districtName": "Lisboa",
+  "districtId": 11,
+  "categories": [
+    {
+      "name": "Lisboa e Arredores",
+      "icon": "restaurant",
+      "points": [
+        {
+          "id": 1101,
+          "name": "The Old House",
+          "short_description": "Bom restaurante no Parque das Nações.",
+          "description": "Localizado na zona moderna de Lisboa (Parque das Nações), referenciado como um bom restaurante.",
+          "image": "imagens/lisboa/old_house.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "30 EUR",
+          "location": "Parque das Nações, Lisboa"
+        },
+        {
+          "id": 1102,
+          "name": "Pátio da Carrasqueira",
+          "short_description": "Restaurante tradicional em Lisboa.",
+          "description": "Espaço de restauração mencionado nas referências da capital.",
+          "image": "imagens/lisboa/patio_carrasqueira.jpg",
+          "schedule": "Sob consulta",
+          "average_price": "Preço médio",
+          "location": "Lisboa"
+        },
+        {
+          "id": 1103,
+          "name": "David da Buraca",
+          "short_description": "Carnes de topo em Benfica.",
+          "description": "Restaurante emblemático conhecido pela excelente qualidade das suas carnes.",
+          "image": "imagens/lisboa/david_buraca.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "25 EUR",
+          "location": "Benfica, Lisboa"
+        },
+        {
+          "id": 1104,
+          "name": "O Panças",
+          "short_description": "Restaurante de referência em Benfica.",
+          "description": "Localizado na zona de Benfica, é uma opção gastronómica consolidada.",
+          "image": "imagens/lisboa/pancas.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "20-25 EUR",
+          "location": "Benfica, Lisboa"
+        },
+        {
+          "id": 1105,
+          "name": "Zé dos Cornos",
+          "short_description": "Famoso pelo bacalhau e entrecosto.",
+          "description": "Tasca típica e muito popular em Lisboa, conhecida pela qualidade do bacalhau e das carnes grelhadas.",
+          "image": "imagens/lisboa/ze_cornos.jpg",
+          "schedule": "Sob consulta",
+          "average_price": "15-20 EUR",
+          "location": "Lisboa Centro"
+        },
+        {
+          "id": 1106,
+          "name": "Maxi Serve",
+          "short_description": "Excelentes diárias.",
+          "description": "Focado em servir refeições diárias de elevada qualidade e rapidez.",
+          "image": "imagens/lisboa/maxi_serve.jpg",
+          "schedule": "Almoços",
+          "average_price": "Económico",
+          "location": "Lisboa"
+        },
+        {
+          "id": 1107,
+          "name": "Às de Comer",
+          "short_description": "Boa pastelaria (Preço elevado).",
+          "description": "Pastelaria referenciada pela qualidade dos seus produtos, embora notada como sendo cara.",
+          "image": "imagens/lisboa/as_comer.jpg",
+          "schedule": "Diário",
+          "average_price": "Puxado",
+          "location": "Lisboa"
+        },
+        {
+          "id": 1108,
+          "name": "Adega das Gravatas",
+          "short_description": "Come-se muito bem (Preço médio-alto).",
+          "description": "Restaurante tradicional famoso pela decoração com gravatas. A comida é de qualidade, mas o preço é um pouco elevado.",
+          "image": "imagens/lisboa/adega_gravatas.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "25-30 EUR",
+          "location": "Carnide, Lisboa"
+        }
+      ]
+    },
+    {
+      "name": "Linha de Cascais, Sintra e Oeiras",
+      "icon": "directions_car",
+      "points": [
+        {
+          "id": 1120,
+          "name": "D. Pedro (Sintra)",
+          "short_description": "Restaurante de referência em Sintra.",
+          "description": "Localizado na histórica vila de Sintra.",
+          "image": "imagens/lisboa/d_pedro_sintra.jpg",
+          "schedule": "Sob consulta",
+          "average_price": "Preço médio",
+          "location": "Sintra"
+        },
+        {
+          "id": 1121,
+          "name": "Corral dos Caprinos",
+          "short_description": "Cozido de topo em Sintra.",
+          "description": "Especialista em cozido à portuguesa. Nota crítica: é necessário chegar antes das 11h30 para garantir lugar.",
+          "image": "imagens/lisboa/corral_caprinos.jpg",
+          "schedule": "Almoços (Cedo)",
+          "average_price": "25 EUR",
+          "location": "Sintra"
+        },
+        {
+          "id": 1122,
+          "name": "O Tasco (Alcabideche / Carnaxide)",
+          "short_description": "Picanha brutal e sistema 'non-stop'.",
+          "description": "Famoso pela picanha servida continuamente até o cliente parar. Exige reserva ou chegada antes das 12h30.",
+          "image": "imagens/lisboa/tasco_alcabideche.jpg",
+          "schedule": "Reserva / Chegar cedo",
+          "average_price": "25 EUR",
+          "location": "Alcabideche / Carnaxide"
+        },
+        {
+          "id": 1123,
+          "name": "Ribs and Company",
+          "short_description": "Especialista em costelas e grelhados americanos.",
+          "description": "Localizado em Oeiras, focado em ribs e gastronomia de estilo steakhouse.",
+          "image": "imagens/lisboa/ribs_company.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "25 EUR",
+          "location": "Oeiras"
+        }
+      ]
+    },
+    {
+      "name": "Ericeira e Litoral Norte",
+      "icon": "waves",
+      "points": [
+        {
+          "id": 1140,
+          "name": "Ribamar",
+          "short_description": "Restaurante de referência na Ericeira.",
+          "description": "Conhecido pela sua localização privilegiada e gastronomia focada no mar.",
+          "image": "imagens/lisboa/ribamar.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "35 EUR",
+          "location": "Ericeira"
+        },
+        {
+          "id": 1141,
+          "name": "Pedra Dura",
+          "short_description": "Opção gastronómica na Ericeira.",
+          "description": "Espaço referenciado na vila costeira da Ericeira.",
+          "image": "imagens/lisboa/pedra_dura.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "20-25 EUR",
+          "location": "Ericeira"
+        }
+      ]
+    }
+  ]
+}

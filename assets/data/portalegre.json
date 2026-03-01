@@ -1,0 +1,22 @@
+{
+  "districtName": "Portalegre",
+  "districtId": 12,
+  "categories": [
+    {
+      "name": "Portalegre",
+      "icon": "restaurant",
+      "points": [
+        {
+          "id": 1201,
+          "name": "O Manel",
+          "short_description": "Boas diárias e sobremesa icónica em Gavião.",
+          "description": "Restaurante referenciado pela qualidade das suas refeições diárias. Destaque para a sobremesa 'pote de ovo'.",
+          "image": "imagens/portalegre/o_manel.jpg",
+          "schedule": "Almoços",
+          "average_price": "Económico",
+          "location": "Gavião"
+        }
+      ]
+    }
+  ]
+}

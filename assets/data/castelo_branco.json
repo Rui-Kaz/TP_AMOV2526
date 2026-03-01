@@ -1,0 +1,88 @@
+{
+  "districtName": "Castelo Branco",
+  "districtId": 5,
+  "categories": [
+    {
+      "name": "Covilhã e Serra",
+      "icon": "restaurant",
+      "points": [
+        {
+          "id": 5001,
+          "name": "Varanda da Estrela",
+          "short_description": "Especialista em arroz de zimbro.",
+          "description": "Localizado na Covilhã, é uma paragem obrigatória para provar o tradicional arroz de zimbro.",
+          "image": "imagens/castelobranco/varanda_estrela.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "25 EUR",
+          "location": "Covilhã"
+        },
+        {
+          "id": 5002,
+          "name": "Taberna Laranjinha",
+          "short_description": "Tasca típica na Covilhã.",
+          "description": "Espaço focado em petiscos e cozinha regional serrana.",
+          "image": "imagens/castelobranco/laranjinha.jpg",
+          "schedule": "Jantar",
+          "average_price": "20 EUR",
+          "location": "Covilhã"
+        },
+        {
+          "id": 5003,
+          "name": "Casas da Ribeira",
+          "short_description": "Restaurante de cozinha tradicional.",
+          "description": "Ponto de referência para quem procura pratos típicos na zona da Covilhã.",
+          "image": "imagens/castelobranco/casas_ribeira.jpg",
+          "schedule": "Sob consulta",
+          "average_price": "Preço médio",
+          "location": "Covilhã"
+        },
+        {
+          "id": 5004,
+          "name": "Paço 100 Pressa",
+          "short_description": "Gastronomia num ambiente histórico.",
+          "description": "Restaurante localizado na Covilhã, conhecido pela sua hospitalidade e pratos bem servidos.",
+          "image": "imagens/castelobranco/paco_100_pressa.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "25 EUR",
+          "location": "Covilhã"
+        },
+        {
+          "id": 5005,
+          "name": "Celso",
+          "short_description": "Pastelaria brutal com boa cerveja.",
+          "description": "Espaço híbrido muito elogiado pela sua pastelaria de qualidade superior e pela cerveja servida.",
+          "image": "imagens/castelobranco/celso.jpg",
+          "schedule": "Diário",
+          "average_price": "Económico",
+          "location": "Covilhã"
+        },
+        {
+          "id": 5006,
+          "name": "Yokozo Sushi",
+          "short_description": "Bom sushi na Covilhã.",
+          "description": "Referência local para os apreciadores de cozinha japonesa.",
+          "image": "imagens/castelobranco/yokozo.jpg",
+          "schedule": "Jantar",
+          "average_price": "25 EUR",
+          "location": "Covilhã"
+        }
+      ]
+    },
+    {
+      "name": "Gastronomia - Castelo Branco Centro",
+      "icon": "lunch_dining",
+      "points": [
+        {
+          "id": 5050,
+          "name": "Dona Amélia",
+          "short_description": "Famoso pelo bom entrecosto.",
+          "description": "Localizado na cidade de Castelo Branco, referenciado pela excelência do seu entrecosto.",
+          "image": "imagens/castelobranco/dona_amelia_cb.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "20 EUR",
+          "location": "Castelo Branco"
+        }
+      ]
+    }
+  ]
+}

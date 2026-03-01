@@ -9,8 +9,15 @@ class Cidade {
 
   factory Cidade.fromJson(Map<String, dynamic> json) {
     return Cidade(
-      id: json['cityId'],
-      name: json['cityName'],
+      id: json['cityId'] ?? json['id'] ?? -1,
+      name: json['cityName'] ?? json['name'] ?? '',
     );
+  }
+
+  Map<String, dynamic> toJson() {
+    return {
+      'cityId': id,
+      'cityName': name,
+    };
   }
 }

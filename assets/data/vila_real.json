@@ -1,0 +1,92 @@
+{
+  "districtName": "Vila Real",
+  "districtId": 17,
+  "categories": [
+    {
+      "name": "Vila Real",
+      "icon": "restaurant",
+      "points": [
+        {
+          "id": 1701,
+          "name": "Restaurante A Talha",
+          "short_description": "Comida tradicional bem servida em Chaves.",
+          "description": "Localizado em Chaves, é conhecido pela sua boa comida tradicional e doses generosas.",
+          "image": "imagens/vilareal/a_talha.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "15-20 EUR",
+          "location": "Chaves"
+        },
+        {
+          "id": 1702,
+          "name": "Restaurante Pensão Flávia (Flaviense)",
+          "short_description": "Comida de excelência com pagamento livre.",
+          "description": "Referenciado como tendo comida de topo. Nota curiosa: o cliente paga o que entender pelo serviço.",
+          "image": "imagens/vilareal/pensao_flavia.jpg",
+          "schedule": "Sob consulta",
+          "average_price": "Variável",
+          "location": "Chaves"
+        },
+        {
+          "id": 1703,
+          "name": "Restaurante Lionel",
+          "short_description": "Especialista em pernil.",
+          "description": "Restaurante em Chaves muito elogiado pelo seu pernil de excelência.",
+          "image": "imagens/vilareal/lionel.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "20 EUR",
+          "location": "Chaves"
+        },
+        {
+          "id": 1704,
+          "name": "Miradouro",
+          "short_description": "Referência para bacalhau em Vidago.",
+          "description": "Localizado em Vidago, conhecido pela qualidade do seu bacalhau.",
+          "image": "imagens/vilareal/miradouro_vidago.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "20 EUR",
+          "location": "Vidago, Chaves"
+        },
+        {
+          "id": 1705,
+          "name": "O Lavrador",
+          "short_description": "Cozinha tradicional em Vidago.",
+          "description": "Espaço focado em pratos típicos da região transmontana.",
+          "image": "imagens/vilareal/lavrador_vidago.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "15-20 EUR",
+          "location": "Vidago, Chaves"
+        },
+        {
+          "id": 1706,
+          "name": "Tayo Sushi",
+          "short_description": "Opção de sushi em Vidago.",
+          "description": "Referenciado como um bom local para apreciar sushi na vila de Vidago.",
+          "image": "imagens/vilareal/tayo_sushi.jpg",
+          "schedule": "Jantar",
+          "average_price": "25 EUR",
+          "location": "Vidago, Chaves"
+        },
+        {
+          "id": 1707,
+          "name": "Restaurante Negrões",
+          "short_description": "Carnes de topo em Vilarinho dos Negrões.",
+          "description": "Localizado em Montalegre. Nota crítica: carne de excelente qualidade, mas exige reserva com 3 meses de antecedência.",
+          "image": "imagens/vilareal/negroes_montalegre.jpg",
+          "schedule": "Apenas por reserva antecipada",
+          "average_price": "25-30 EUR",
+          "location": "Vilarinho dos Negrões, Montalegre"
+        },
+        {
+          "id": 1708,
+          "name": "Zé.Come",
+          "short_description": "Boas francesinhas em Vila Real.",
+          "description": "Localizado na cidade de Vila Real, conhecido pela qualidade das suas francesinhas.",
+          "image": "imagens/vilareal/ze_come.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "12-15 EUR",
+          "location": "Vila Real"
+        }
+      ]
+    }
+  ]
+}

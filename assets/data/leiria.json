@@ -1,0 +1,280 @@
+{
+  "districtName": "Leiria",
+  "districtId": 10,
+  "categories": [
+    {
+      "name": "Leiria e Arredores",
+      "icon": "restaurant",
+      "points": [
+        {
+          "id": 1001,
+          "name": "Restaurante Morgatões",
+          "short_description": "Leitão de referência à saída de Leiria.",
+          "description": "Localizado à saída de Leiria a caminho de Pombal. Embora seja caro, o leitão é considerado de topo.",
+          "image": "imagens/leiria/morgatoes.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "30 EUR",
+          "location": "Leiria / Pombal"
+        },
+        {
+          "id": 1002,
+          "name": "O David",
+          "short_description": "Boas diárias em Ortigosa.",
+          "description": "Restaurante focado em almoços diários com boa qualidade em Ortigosa.",
+          "image": "imagens/leiria/david_ortigosa.jpg",
+          "schedule": "Almoços",
+          "average_price": "Económico",
+          "location": "Ortigosa, Leiria"
+        },
+        {
+          "id": 1003,
+          "name": "Aldeia dos Sabores",
+          "short_description": "Pastelaria de qualidade.",
+          "description": "Espaço de referência para pastelaria na zona de Leiria.",
+          "image": "imagens/leiria/aldeia_sabores.jpg",
+          "schedule": "Diário",
+          "average_price": "Económico",
+          "location": "Leiria"
+        },
+        {
+          "id": 1004,
+          "name": "Buraco da Velha",
+          "short_description": "Tasco com picanha fenomenal.",
+          "description": "Tasco típico com diárias muito boas. A picanha é descrita como fenomenal.",
+          "image": "imagens/leiria/buraco_velha.jpg",
+          "schedule": "Almoços e Jantares",
+          "average_price": "15 EUR",
+          "location": "Leiria"
+        },
+        {
+          "id": 1005,
+          "name": "O Mário",
+          "short_description": "Boas diárias em Cortes.",
+          "description": "Opção recomendada para refeições diárias na zona de Cortes.",
+          "image": "imagens/leiria/mario_cortes.jpg",
+          "schedule": "Almoços",
+          "average_price": "Económico",
+          "location": "Cortes, Leiria"
+        },
+        {
+          "id": 1006,
+          "name": "Matilde da Noca",
+          "short_description": "Boa mesa com vista privilegiada.",
+          "description": "Restaurante que combina a qualidade gastronómica com uma vista agradável.",
+          "image": "imagens/leiria/matilde_noca.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "20-25 EUR",
+          "location": "Leiria"
+        },
+        {
+          "id": 1007,
+          "name": "Casarão",
+          "short_description": "Refeições e leite creme caseiro.",
+          "description": "Conhecido pelas boas refeições e pelo leite creme de fabrico caseiro.",
+          "image": "imagens/leiria/casarao.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "20 EUR",
+          "location": "Leiria"
+        }
+      ]
+    },
+    {
+      "name": "Porto de Mós, Batalha e Fátima",
+      "icon": "castle",
+      "points": [
+        {
+          "id": 1020,
+          "name": "Fonte do Corvo",
+          "short_description": "Leitão de topo em Porto de Mós.",
+          "description": "Restaurante de referência para comer leitão na região.",
+          "image": "imagens/leiria/fonte_corvo.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "25 EUR",
+          "location": "Porto de Mós"
+        },
+        {
+          "id": 1021,
+          "name": "Café Sweet Vintage",
+          "short_description": "Vista fantástica junto às Grutas.",
+          "description": "Localizado ao lado das grutas de Mira de Aire, oferece uma vista fantástica.",
+          "image": "imagens/leiria/sweet_vintage.jpg",
+          "schedule": "Diário",
+          "average_price": "Económico",
+          "location": "Mira de Aire"
+        },
+        {
+          "id": 1022,
+          "name": "Casal Velho",
+          "short_description": "Bacalhau ou costeleta de vitela.",
+          "description": "Localizado em Casal Vale Ventos (Alcobaça), muito bom para bacalhau ou costeleta de vitela.",
+          "image": "imagens/leiria/casal_velho.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "25 EUR",
+          "location": "Alcobaça"
+        },
+        {
+          "id": 1023,
+          "name": "Marmita do Zé Grande",
+          "short_description": "Boa posta de vitela em S. Mamede.",
+          "description": "Especialista em posta de vitela de qualidade.",
+          "image": "imagens/leiria/ze_grande.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "20 EUR",
+          "location": "S. Mamede"
+        },
+        {
+          "id": 1024,
+          "name": "Burro Velho",
+          "short_description": "Restaurante típico na Batalha.",
+          "description": "Espaço gastronómico de referência no município da Batalha.",
+          "image": "imagens/leiria/burro_velho.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "25 EUR",
+          "location": "Batalha"
+        },
+        {
+          "id": 1025,
+          "name": "Inigma",
+          "short_description": "Hamburgueria na Batalha.",
+          "description": "Opção moderna de hambúrgueres artesanais.",
+          "image": "imagens/leiria/inigma.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "12 EUR",
+          "location": "Batalha"
+        },
+        {
+          "id": 1026,
+          "name": "Restaurante Shrek",
+          "short_description": "Ponto curioso em Fátima.",
+          "description": "Referenciado como uma opção em Fátima (com dúvida sobre a localização exata no repositório original).",
+          "image": "imagens/leiria/shrek.jpg",
+          "schedule": "Sob consulta",
+          "average_price": "Preço médio",
+          "location": "Fátima"
+        },
+        {
+          "id": 1027,
+          "name": "Zé dos Frangos",
+          "short_description": "Churrasqueira barata em Cruz da Légua.",
+          "description": "Boa churrasqueira e muito económica.",
+          "image": "imagens/leiria/ze_frangos.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "10-12 EUR",
+          "location": "Cruz da Légua"
+        }
+      ]
+    },
+    {
+      "name": "Zona Costeira - Nazaré e Caldas",
+      "icon": "waves",
+      "points": [
+        {
+          "id": 1050,
+          "name": "Sitiado",
+          "short_description": "Bom peixe na Nazaré.",
+          "description": "Restaurante de peixe de referência na vila costeira.",
+          "image": "imagens/leiria/sitiado.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "25 EUR",
+          "location": "Nazaré"
+        },
+        {
+          "id": 1051,
+          "name": "Aki-d'el-Mar",
+          "short_description": "Marisqueira de qualidade (Cara).",
+          "description": "Boa marisqueira na Nazaré, mas com preços acima da média.",
+          "image": "imagens/leiria/akidelmar.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "40 EUR+",
+          "location": "Nazaré"
+        },
+        {
+          "id": 1052,
+          "name": "A Tasquinha",
+          "short_description": "Clássico da Nazaré.",
+          "description": "Espaço típico e muito popular para provar a gastronomia local.",
+          "image": "imagens/leiria/tasquinha_nazare.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "20-25 EUR",
+          "location": "Nazaré"
+        },
+        {
+          "id": 1053,
+          "name": "Nova Caravela / Pesca no Prato",
+          "short_description": "Peixe fresco em S. Martinho do Porto.",
+          "description": "Opções de topo para peixe fresco junto à baía.",
+          "image": "imagens/leiria/caravela.jpg",
+          "schedule": "Diário",
+          "average_price": "25 EUR",
+          "location": "S. Martinho do Porto"
+        },
+        {
+          "id": 1054,
+          "name": "Pão de Ló de Alfeizerão",
+          "short_description": "Doce regional icónico.",
+          "description": "Paragem obrigatória para provar o autêntico pão de ló húmido.",
+          "image": "imagens/leiria/alfeizerao.jpg",
+          "schedule": "Diário",
+          "average_price": "Económico",
+          "location": "Alfeizerão"
+        }
+      ]
+    },
+    {
+      "name": "Pombal e Eixo EN1",
+      "icon": "directions_car",
+      "points": [
+        {
+          "id": 1080,
+          "name": "Bom Manjar",
+          "short_description": "Arroz de tomate de topo.",
+          "description": "Localizado em Pombal, conhecido especialmente pelo seu arroz de tomate.",
+          "image": "imagens/leiria/bom_manjar.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "15-20 EUR",
+          "location": "Pombal"
+        },
+        {
+          "id": 1081,
+          "name": "Vintage",
+          "short_description": "Boa carne e ambiente bonito.",
+          "description": "Restaurante com ambiente elegante e excelentes cortes de carne.",
+          "image": "imagens/leiria/vintage.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "25-30 EUR",
+          "location": "Pombal"
+        },
+        {
+          "id": 1082,
+          "name": "O Cartário",
+          "short_description": "Comer bem e em quantidade.",
+          "description": "Localizado na EN1, focado em doses generosas e comida tradicional.",
+          "image": "imagens/leiria/cartario.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "15-20 EUR",
+          "location": "EN1, Pombal"
+        },
+        {
+          "id": 1083,
+          "name": "O Pote",
+          "short_description": "Rodízio de leitão.",
+          "description": "Bom para carne e conhecido pelo seu almoço de rodízio de leitão.",
+          "image": "imagens/leiria/pote.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "20 EUR",
+          "location": "Pombal"
+        },
+        {
+          "id": 1084,
+          "name": "Jardim de Itália",
+          "short_description": "Italiano bom e barato.",
+          "description": "Opções de pizza, massa e risoto com excelente preço.",
+          "image": "imagens/leiria/jardim_italia.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "12-15 EUR",
+          "location": "Pombal"
+        }
+      ]
+    }
+  ]
+}

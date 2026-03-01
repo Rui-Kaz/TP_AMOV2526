@@ -1,0 +1,58 @@
+{
+  "districtName": "Setúbal",
+  "districtId": 15,
+  "categories": [
+    {
+      "name": "Setúbal - Seixal e Margem Sul",
+      "icon": "bakery_dining",
+      "points": [
+        {
+          "id": 15001,
+          "name": "Xandite",
+          "short_description": "Pastelaria de referência com excelentes salgados.",
+          "description": "Localizado no Seixal, este espaço é conhecido pela sua pastelaria de qualidade e pela oferta de salgados muito recomendados.",
+          "image": "imagens/setubal/xandite.jpg",
+          "schedule": "Diário",
+          "average_price": "Económico",
+          "location": "Seixal"
+        },
+        {
+          "id": 15002,
+          "name": "Restaurante Japonês Miyagi",
+          "short_description": "Cozinha asiática de qualidade (Noodles e Ramen).",
+          "description": "Restaurante japonês muito bom, focado em noodles, ramen e pratos de arroz, servidos com rigor e qualidade no Seixal.",
+          "image": "imagens/setubal/miyagi.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "20 EUR",
+          "location": "Seixal"
+        }
+      ]
+    },
+    {
+      "name": "Gastronomia - Grândola e Litoral Alentejano",
+      "icon": "restaurant",
+      "points": [
+        {
+          "id": 15020,
+          "name": "Amoreiras",
+          "short_description": "Boas diárias em Grândola.",
+          "description": "Restaurante referenciado pelas suas refeições diárias de qualidade na vila de Grândola.",
+          "image": "imagens/setubal/amoreiras.jpg",
+          "schedule": "Almoços",
+          "average_price": "Económico",
+          "location": "Grândola"
+        },
+        {
+          "id": 15021,
+          "name": "Cruzamento",
+          "short_description": "Restaurante de diárias bem servido e barato.",
+          "description": "Espaço ideal para almoços diários, conhecido por ser barato e servir doses generosas.",
+          "image": "imagens/setubal/cruzamento.jpg",
+          "schedule": "Almoços",
+          "average_price": "Económico",
+          "location": "Grândola"
+        }
+      ]
+    }
+  ]
+}

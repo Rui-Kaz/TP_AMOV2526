@@ -1,6 +1,9 @@
 import 'package:flutter/material.dart';
+import 'package:provider/provider.dart';
+import '../l10n/app_localizations.dart';
 import '../models/point_interess.dart';
-import '../services/favorite_service.dart';
+import '../providers/data_provider.dart';
+import '../services/image_service.dart';
 
 class DetailScreen extends StatefulWidget {
   final PontoInteresse point;
@@ -12,8 +15,7 @@ class DetailScreen extends StatefulWidget {
 }
 
 class _DetailScreenState extends State<DetailScreen> {
-  final FavoriteService _favoriteService = FavoriteService();
-  bool _isFav = false; // Controla o estado visual do coração
+  bool _isFav = false;
 
   @override
   void initState() {
@@ -21,30 +23,27 @@ class _DetailScreenState extends State<DetailScreen> {
     _checkFavoriteStatus();
   }
 
-  // Verifica se este local já estava nos favoritos ao abrir o ecrã
   void _checkFavoriteStatus() async {
-    bool favStatus = await _favoriteService.isFavorite(widget.point.id);
-    setState(() {
-      _isFav = favStatus;
-    });
+    final dataProvider = context.read<DataProvider>();
+    if (widget.point.id != null) {
+      bool favStatus = await dataProvider.isFavorite(widget.point.id!);
+      setState(() => _isFav = favStatus);
+    }
   }
 
-  // Função chamada quando se clica no coração
   void _onFavoritePressed() async {
-    // Chama o DataManager para atualizar a memória
-    bool newStatus = await _favoriteService.toggleFavorite(widget.point.id);
+    if (widget.point.id == null) return;
+    final dataProvider = context.read<DataProvider>();
+    bool newStatus = await dataProvider.toggleFavorite(widget.point.id!);
 
-    // Atualiza o ícone no ecrã
-    setState(() {
-      _isFav = newStatus;
-    });
+    setState(() => _isFav = newStatus);
 
-    // Feedback visual para o utilizador
     if (mounted) {
+      final l10n = AppLocalizations.of(context)!;
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(
           content: Text(
-            newStatus ? 'Adicionado aos Favoritos!' : 'Removido dos Favoritos',
+            newStatus ? l10n.addedToFavorites : l10n.removedFromFavorites,
           ),
           duration: const Duration(seconds: 1),
         ),
@@ -54,6 +53,8 @@ class _DetailScreenState extends State<DetailScreen> {
 
   @override
   Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context)!;
+
     return Scaffold(
       appBar: AppBar(title: Text(widget.point.name)),
       floatingActionButton: FloatingActionButton(
@@ -71,13 +72,12 @@ class _DetailScreenState extends State<DetailScreen> {
           return FadeTransition(
             opacity: animation,
             child: SlideTransition(
-              position:
-                  Tween<Offset>(
-                    begin: const Offset(0.05, 0),
-                    end: Offset.zero,
-                  ).animate(
-                    CurvedAnimation(parent: animation, curve: Curves.easeInOut),
-                  ),
+              position: Tween<Offset>(
+                begin: const Offset(0.05, 0),
+                end: Offset.zero,
+              ).animate(
+                CurvedAnimation(parent: animation, curve: Curves.easeInOut),
+              ),
               child: child,
             ),
           );
@@ -85,15 +85,13 @@ class _DetailScreenState extends State<DetailScreen> {
         child: OrientationBuilder(
           key: ValueKey(MediaQuery.of(context).orientation),
           builder: (context, orientation) {
-            // --- 1. DEFINIR A PEÇA DA IMAGEM ---
-            final Widget imagem = Image.asset(
-              'assets/${widget.point.image}',
+            final Widget imagem = ImageService.buildImage(
+              widget.point.image,
               width: double.infinity,
               height: 250,
               fit: BoxFit.cover,
             );
 
-            // define peça de conteudo
             final Widget conteudo = Padding(
               padding: const EdgeInsets.all(16.0),
               child: Column(
@@ -137,24 +135,32 @@ class _DetailScreenState extends State<DetailScreen> {
                   // Informações (Horário e Localização)
                   _buildInfoRow(
                     Icons.access_time,
-                    'Horário:',
+                    '${l10n.schedule}:',
                     widget.point.schedule,
                   ),
                   const SizedBox(height: 8),
                   _buildInfoRow(
                     Icons.location_on,
-                    'Local:',
+                    '${l10n.location}:',
                     widget.point.location,
                   ),
-
+                  if (widget.point.districtName != null) ...[
+                    const SizedBox(height: 8),
+                    _buildInfoRow(
+                      Icons.map,
+                      '${l10n.district}:',
+                      widget.point.districtName!,
+                    ),
+                  ],
                   const SizedBox(height: 20),
                   const Divider(),
                   const SizedBox(height: 10),
 
                   // Descrição Completa
-                  const Text(
-                    "Sobre",
-                    style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
+                  Text(
+                    l10n.description,
+                    style: const TextStyle(
+                        fontSize: 18, fontWeight: FontWeight.bold),
                   ),
                   const SizedBox(height: 8),
                   Text(

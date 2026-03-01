@@ -1,0 +1,342 @@
+{
+  "districtName": "Coimbra",
+  "districtId": 6,
+  "categories": [
+    {
+      "name": "Coimbra Centro",
+      "icon": "restaurant",
+      "points": [
+        {
+          "id": 6001,
+          "name": "Restaurante O Convento",
+          "short_description": "Cozinha regional de qualidade.",
+          "description": "Espaço gastronómico referenciado pela boa qualidade geral em Coimbra.",
+          "image": "imagens/coimbra/convento.jpg",
+          "schedule": "Sob consulta",
+          "average_price": "Preço médio",
+          "location": "Coimbra"
+        },
+        {
+          "id": 6002,
+          "name": "Restaurante Os Olivais",
+          "short_description": "Localizado no Estádio ou Pavilhão dos Olivais.",
+          "description": "Ponto de restauração integrado em complexo desportivo.",
+          "image": "imagens/coimbra/olivais.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "15-20 EUR",
+          "location": "Olivais, Coimbra"
+        },
+        {
+          "id": 6003,
+          "name": "Toca do Velhaco",
+          "short_description": "Espaço de restauração tradicional.",
+          "description": "Restaurante focado em cozinha típica.",
+          "image": "imagens/coimbra/toca_velhaco.jpg",
+          "schedule": "Sob consulta",
+          "average_price": "Preço médio",
+          "location": "Coimbra"
+        },
+        {
+          "id": 6004,
+          "name": "Café com Arte",
+          "short_description": "Pub com ambiente artístico.",
+          "description": "Bom pub para convívio e bebidas com vertente cultural.",
+          "image": "imagens/coimbra/cafe_arte.jpg",
+          "schedule": "Noite",
+          "average_price": "Económico",
+          "location": "Coimbra Centro"
+        },
+        {
+          "id": 6005,
+          "name": "Dona Tasca",
+          "short_description": "Especialista em tapas e petiscos.",
+          "description": "Espaço ideal para partilhar petiscos tradicionais.",
+          "image": "imagens/coimbra/dona_tasca.jpg",
+          "schedule": "Jantar",
+          "average_price": "15 EUR",
+          "location": "Coimbra"
+        },
+        {
+          "id": 6006,
+          "name": "La-Vara",
+          "short_description": "Hamburgueria artesanal.",
+          "description": "Focada em hambúrgueres com combinações variadas.",
+          "image": "imagens/coimbra/lavara.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "12 EUR",
+          "location": "Coimbra"
+        },
+        {
+          "id": 6007,
+          "name": "Nova Lis / Novalis",
+          "short_description": "Crepes e Gofres de referência.",
+          "description": "Casa de gofres de topo com gelados e chocolates caseiros. Localizada também em Santa Clara.",
+          "image": "imagens/coimbra/novalis.jpg",
+          "schedule": "Tarde e Noite",
+          "average_price": "8 EUR",
+          "location": "Coimbra / Santa Clara"
+        },
+        {
+          "id": 6008,
+          "name": "Dux Tasca e Petiscos",
+          "short_description": "Tapas e vinhos.",
+          "description": "Conceito moderno de petiscos com boa garrafeira.",
+          "image": "imagens/coimbra/dux.jpg",
+          "schedule": "Jantar",
+          "average_price": "20-25 EUR",
+          "location": "Coimbra"
+        },
+        {
+          "id": 6009,
+          "name": "Notes Bar and Kitchen",
+          "short_description": "Especialista em carnes maturadas.",
+          "description": "Restaurante focado na qualidade superior das carnes e cortes selecionados.",
+          "image": "imagens/coimbra/notes.jpg",
+          "schedule": "Jantar",
+          "average_price": "30 EUR",
+          "location": "Coimbra"
+        },
+        {
+          "id": 6010,
+          "name": "Murphies",
+          "short_description": "Bar de Rock.",
+          "description": "Espaço noturno com ambiente focado em música rock.",
+          "image": "imagens/coimbra/murphies.jpg",
+          "schedule": "Noite",
+          "average_price": "Bebidas",
+          "location": "Coimbra"
+        },
+        {
+          "id": 6011,
+          "name": "Navegadores",
+          "short_description": "Petiscos e ambiente descontraído.",
+          "description": "Local para petiscar em ambiente informal.",
+          "image": "imagens/coimbra/navegadores.jpg",
+          "schedule": "Noite",
+          "average_price": "15 EUR",
+          "location": "Coimbra"
+        },
+        {
+          "id": 6012,
+          "name": "Shari / Ishi / Peculiar",
+          "short_description": "A tríade do sushi de qualidade.",
+          "description": "Espaços referenciados como o topo do sushi em Coimbra. O Peculiar é destacado como 'topo mas puxadito'.",
+          "image": "imagens/coimbra/sushi_peculiar.jpg",
+          "schedule": "Jantar / Reserva",
+          "average_price": "30-40 EUR",
+          "location": "Coimbra"
+        },
+        {
+          "id": 6013,
+          "name": "Fu 89 / Tenshi",
+          "short_description": "Sushi em regime de rodízio.",
+          "description": "Opções de rodízio de sushi com boa relação quantidade-preço.",
+          "image": "imagens/coimbra/tenshi.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "18-22 EUR",
+          "location": "Coimbra"
+        },
+        {
+          "id": 6014,
+          "name": "O Santos",
+          "short_description": "Especialista em Leitão.",
+          "description": "Referência na cidade para os apreciadores de leitão assado.",
+          "image": "imagens/coimbra/santos_leitao.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "25 EUR",
+          "location": "Coimbra"
+        },
+        {
+          "id": 6015,
+          "name": "Fuhua",
+          "short_description": "Cozinha chinesa de qualidade.",
+          "description": "Considerado um bom restaurante chinês na cidade.",
+          "image": "imagens/coimbra/fuhua.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "15 EUR",
+          "location": "Coimbra"
+        },
+        {
+          "id": 6016,
+          "name": "Praxis / Tertúlia",
+          "short_description": "Cervejaria artesanal e petiscos.",
+          "description": "A Praxis destaca-se pela produção própria de cerveja de Coimbra.",
+          "image": "imagens/coimbra/praxis.jpg",
+          "schedule": "Diário",
+          "average_price": "20 EUR",
+          "location": "Coimbra"
+        },
+        {
+          "id": 6017,
+          "name": "Cervejaria Almedina",
+          "short_description": "Cervejaria clássica.",
+          "description": "Um dos pontos icónicos para cerveja e mariscos/pregos.",
+          "image": "imagens/coimbra/almedina.jpg",
+          "schedule": "Diário",
+          "average_price": "15-20 EUR",
+          "location": "Coimbra Centro"
+        },
+        {
+          "id": 6018,
+          "name": "Restaurante Nacional",
+          "short_description": "Restaurante histórico da Baixa.",
+          "description": "Referência de cozinha tradicional no centro de Coimbra.",
+          "image": "imagens/coimbra/nacional.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "20 EUR",
+          "location": "Baixa, Coimbra"
+        },
+        {
+          "id": 6019,
+          "name": "Welcome Bar",
+          "short_description": "Famoso pelas caipirinhas.",
+          "description": "Conhecido pela caipirinha de topo a preços muito económicos (1,5€).",
+          "image": "imagens/coimbra/welcome_bar.jpg",
+          "schedule": "Noite",
+          "average_price": "Económico",
+          "location": "Coimbra"
+        },
+        {
+          "id": 6020,
+          "name": "Solar do Bacalhau",
+          "short_description": "Especialista em bacalhau.",
+          "description": "Restaurante de referência para variados pratos de bacalhau.",
+          "image": "imagens/coimbra/solar_bacalhau.jpg",
+          "schedule": "Diário",
+          "average_price": "25 EUR",
+          "location": "Coimbra"
+        },
+        {
+          "id": 6021,
+          "name": "IL Tartufo",
+          "short_description": "Cozinha italiana de topo.",
+          "description": "Restaurante italiano altamente recomendado pela qualidade autêntica.",
+          "image": "imagens/coimbra/tartufo.jpg",
+          "schedule": "Jantar / Reserva",
+          "average_price": "30 EUR",
+          "location": "Coimbra"
+        },
+        {
+          "id": 6022,
+          "name": "Café Santa Cruz",
+          "short_description": "Café histórico com Fado ao vivo.",
+          "description": "Localizado numa antiga igreja, oferece fado de Coimbra ao vivo. Paragem obrigatória.",
+          "image": "imagens/coimbra/santa_cruz.jpg",
+          "schedule": "Diário",
+          "average_price": "Preço Café",
+          "location": "Praça 8 de Maio, Coimbra"
+        },
+        {
+          "id": 6023,
+          "name": "Tasca Zé dos Ossos",
+          "short_description": "Tasca emblemática da Baixa.",
+          "description": "Famosa pelos seus ossos e petiscos. Ambiente típico e muito concorrido.",
+          "image": "imagens/coimbra/ze_ossos.jpg",
+          "schedule": "Sob consulta",
+          "average_price": "Económico",
+          "location": "Beco do Forno, Coimbra"
+        },
+        {
+          "id": 6024,
+          "name": "Terraço da Alta",
+          "short_description": "Restaurante elegante com vista panorâmica.",
+          "description": "Espaço sofisticado com uma vista brutal sobre a cidade. Caro mas de excelência.",
+          "image": "imagens/coimbra/terraco_alta.jpg",
+          "schedule": "Jantar / Copo",
+          "average_price": "40 EUR+",
+          "location": "Alta de Coimbra"
+        },
+        {
+          "id": 6025,
+          "name": "Restaurante Refeitro",
+          "short_description": "Gastronomia e atelier de olaria.",
+          "description": "Espaço único que combina boa mesa com experiência de olaria. Preço mais elevado pela experiência.",
+          "image": "imagens/coimbra/refeitro.jpg",
+          "schedule": "Sob reserva",
+          "average_price": "35-40 EUR",
+          "location": "Coimbra (Quinta das Lágrimas)"
+        },
+        {
+          "id": 6501,
+          "name": "Cota da Azenha",
+          "short_description": "Especialista em cabrito em Penacova.",
+          "description": "Restaurante com dois pisos localizado antes da ponte velha, junto à EN2.",
+          "image": "imagens/penacova/cota_azenha.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "20 EUR",
+          "location": "Penacova"
+        },
+        {
+          "id": 6502,
+          "name": "O Burgo",
+          "short_description": "Cozinha serrana na Lousã.",
+          "description": "Localizado junto às piscinas naturais, é um ícone da gastronomia da Lousã.",
+          "image": "imagens/lousa/burgo.jpg",
+          "schedule": "Diário",
+          "average_price": "25 EUR",
+          "location": "Castelo da Lousã"
+        },
+        {
+          "id": 6503,
+          "name": "Zagallo Steakhouse",
+          "short_description": "Carnes maturadas de topo.",
+          "description": "Referência na Figueira da Foz para amantes de carne maturada. Preço elevado.",
+          "image": "imagens/figueira/zagallo.jpg",
+          "schedule": "Jantar",
+          "average_price": "35-40 EUR",
+          "location": "Figueira da Foz"
+        },
+        {
+          "id": 6504,
+          "name": "Alma Deus",
+          "short_description": "Excelente bacalhau na Tocha.",
+          "description": "Restaurante na EN109 com bacalhau de excelência. Aberto apenas às 4as e 6as feiras.",
+          "image": "imagens/tocha/alma_deus.jpg",
+          "schedule": "4ª e 6ª Feiras",
+          "average_price": "25 EUR",
+          "location": "Tocha (Cantanhede)"
+        },
+        {
+          "id": 6505,
+          "name": "O Telheiro",
+          "short_description": "Restaurante de referência em Soure.",
+          "description": "Localizado 'no meio do nada', mas muito apreciado pela sua qualidade.",
+          "image": "imagens/soure/telheiro.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "20 EUR",
+          "location": "Soure"
+        },
+        {
+          "id": 6506,
+          "name": "Bolo de Cornos e de Ançã",
+          "short_description": "Pastelaria tradicional de Ançã.",
+          "description": "Pão doce tradicional e muito apreciado da vila de Ançã.",
+          "image": "imagens/anca/bolo_tradicional.jpg",
+          "schedule": "Manhã / Tarde",
+          "average_price": "Económico",
+          "location": "Ançã"
+        },
+        {
+          "id": 6801,
+          "name": "Escondidinho / Cantinho dos Reis / O Recanto",
+          "short_description": "O trio dos jantares académicos.",
+          "description": "Espaços clássicos para jantares de grupos de estudantes com menus acessíveis.",
+          "image": "imagens/coimbra/jantares_academicos.jpg",
+          "schedule": "Jantares",
+          "average_price": "12-15 EUR",
+          "location": "Coimbra"
+        },
+        {
+          "id": 6802,
+          "name": "Taberna Casa Costa",
+          "short_description": "Petiscos para estudantes.",
+          "description": "Ideal para convívio estudantil e petiscos rápidos.",
+          "image": "imagens/coimbra/casa_costa.jpg",
+          "schedule": "Noite",
+          "average_price": "Económico",
+          "location": "Coimbra"
+        }
+      ]
+    }
+  ]
+}

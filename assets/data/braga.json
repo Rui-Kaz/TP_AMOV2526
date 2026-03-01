@@ -1,0 +1,114 @@
+{
+  "districtName": "Braga",
+  "districtId": 3,
+  "categories": [
+    {
+      "name": "Braga e Arredores",
+      "icon": "restaurant",
+      "points": [
+        {
+          "id": 3001,
+          "name": "Taberna Belga",
+          "short_description": "A francesinha mais famosa de Braga.",
+          "description": "Considerada por muitos uma paragem obrigatória em Braga pela qualidade do molho e da carne.",
+          "image": "imagens/braga/taberna_belga.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "15-20 EUR",
+          "location": "Braga"
+        },
+        {
+          "id": 3002,
+          "name": "Why Not",
+          "short_description": "Bar de referência em Braga.",
+          "description": "Espaço ideal para convívio e bebidas no centro da cidade.",
+          "image": "imagens/braga/why_not.jpg",
+          "schedule": "Noite",
+          "average_price": "Bebidas",
+          "location": "Braga"
+        },
+        {
+          "id": 3003,
+          "name": "Restaurante Adelaide",
+          "short_description": "Cozinha regional em Soengas.",
+          "description": "Localizado na zona de Vieira do Minho (Soengas), conhecido pela sua gastronomia tradicional.",
+          "image": "imagens/braga/adelaide.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "20 EUR",
+          "location": "Soengas, Vieira do Minho"
+        }
+      ]
+    },
+    {
+      "name": "Gastronomia - Guimarães e Famalicão",
+      "icon": "history_edu",
+      "points": [
+        {
+          "id": 3020,
+          "name": "Dom Henrique",
+          "short_description": "Carne e batatas de excelência.",
+          "description": "Localizado em Joane (Vila Nova de Famalicão), destaca-se pela carne de qualidade e batatas brutais.",
+          "image": "imagens/braga/dom_henrique.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "20-25 EUR",
+          "location": "Joane, V. N. Famalicão"
+        },
+        {
+          "id": 3021,
+          "name": "Adega dos Caquinhos",
+          "short_description": "Comida tradicional em Guimarães.",
+          "description": "Tasca típica no centro de Guimarães com foco em pratos tradicionais portugueses.",
+          "image": "imagens/braga/caquinhos.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "15 EUR",
+          "location": "Guimarães"
+        },
+        {
+          "id": 3022,
+          "name": "Restaurante Café Barroso",
+          "short_description": "Ponto de paragem onde se come bem.",
+          "description": "Local de restauração em Guimarães referenciado pela sua boa cozinha.",
+          "image": "imagens/braga/cafe_barroso.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "15-20 EUR",
+          "location": "Guimarães"
+        },
+        {
+          "id": 3023,
+          "name": "Restaurante Mafra / Restaurante das Oliveiras",
+          "short_description": "Opções de restauração em Guimarães.",
+          "description": "Estabelecimentos de referência local para refeições completas em Guimarães.",
+          "image": "imagens/braga/mafra_guimaraes.jpg",
+          "schedule": "Sob consulta",
+          "average_price": "Preço médio",
+          "location": "Guimarães"
+        }
+      ]
+    },
+    {
+      "name": "Gastronomia - Gerês (Braga)",
+      "icon": "terrain",
+      "points": [
+        {
+          "id": 3040,
+          "name": "Lurdes Capela",
+          "short_description": "Carne de elevada qualidade no Gerês.",
+          "description": "Localizado na Vila do Gerês, é um dos restaurantes mais procurados pela excelência da sua carne.",
+          "image": "imagens/braga/lurdes_capela.jpg",
+          "schedule": "Diário",
+          "average_price": "25 EUR",
+          "location": "Vila do Gerês, Terras de Bouro"
+        },
+        {
+          "id": 3041,
+          "name": "O Abocanhado",
+          "short_description": "Cozinha regional com vista panorâmica.",
+          "description": "Situado em Brufe, oferece uma das melhores vistas da serra combinada com gastronomia regional de autor.",
+          "image": "imagens/braga/abocanhado.jpg",
+          "schedule": "Sob reserva",
+          "average_price": "30 EUR",
+          "location": "Brufe, Terras de Bouro"
+        }
+      ]
+    }
+  ]
+}

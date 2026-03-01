@@ -1,0 +1,42 @@
+{
+  "districtName": "Santarém",
+  "districtId": 14,
+  "categories": [
+    {
+      "name": "Santarém - Ribatejo e Fátima",
+      "icon": "restaurant",
+      "points": [
+        {
+          "id": 1401,
+          "name": "Taberna Rentini",
+          "short_description": "Boas diárias no Grainho.",
+          "description": "Restaurante referenciado pela qualidade das suas refeições diárias, localizado no Grainho, Santarém.",
+          "image": "imagens/santarem/rentini.jpg",
+          "schedule": "Almoços",
+          "average_price": "Económico",
+          "location": "Grainho, Santarém"
+        },
+        {
+          "id": 1402,
+          "name": "O Castiço",
+          "short_description": "Diárias económicas a 10€.",
+          "description": "Localizado em Mouriscas (Abrantes), conhecido por servir boas diárias com excelente relação qualidade-preço.",
+          "image": "imagens/santarem/castico.jpg",
+          "schedule": "Almoços",
+          "average_price": "10 EUR",
+          "location": "Mouriscas, Abrantes"
+        },
+        {
+          "id": 1403,
+          "name": "Restaurante Adegas",
+          "short_description": "Boas diárias em Fátima.",
+          "description": "Espaço focado em refeições diárias com preços equilibrados, localizado no centro de Fátima.",
+          "image": "imagens/santarem/adegas_fatima.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "8-18 EUR",
+          "location": "Fátima, Ourém"
+        }
+      ]
+    }
+  ]
+}

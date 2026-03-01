@@ -1,0 +1,62 @@
+{
+  "districtName": "Faro",
+  "districtId": 8,
+  "categories": [
+    {
+      "name": "Faro",
+      "icon": "beach_access",
+      "points": [
+        {
+          "id": 8001,
+          "name": "Pizzaria Oliva",
+          "short_description": "Pizza a metro em Lagos.",
+          "description": "Localizado em Lagos, este espaço é especializado em pizzas servidas ao metro, ideais para grupos.",
+          "image": "imagens/algarve/pizzaria_oliva.jpg",
+          "schedule": "Jantar",
+          "average_price": "15-20 EUR",
+          "location": "Lagos"
+        },
+        {
+          "id": 8002,
+          "name": "A Forja",
+          "short_description": "Restaurante bom, farto e bem servido.",
+          "description": "Referência em Lagos pela qualidade e quantidade das doses. Nota: Menu referenciado a 10€.",
+          "image": "imagens/algarve/a_forja.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "10-15 EUR",
+          "location": "Lagos"
+        },
+        {
+          "id": 8003,
+          "name": "Beira Rio",
+          "short_description": "Bom bacalhau caseiro em Silves.",
+          "description": "Restaurante focado em cozinha tradicional portuguesa, com destaque para a preparação do bacalhau.",
+          "image": "imagens/algarve/beira_rio.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "20 EUR",
+          "location": "Silves"
+        },
+        {
+          "id": 8004,
+          "name": "A Parradinha / Ourio",
+          "short_description": "Restaurantes de cozinha caseira e tradicional.",
+          "description": "Dois espaços em Silves conhecidos pelo ambiente familiar e pratos típicos da região algarvia.",
+          "image": "imagens/algarve/caseiro_silves.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "15-20 EUR",
+          "location": "Silves"
+        },
+        {
+          "id": 8005,
+          "name": "Casa Cinzas",
+          "short_description": "Especialista em Cozido à Portuguesa.",
+          "description": "Restaurante em Silves muito procurado pelo seu cozido. Nota: Exige reserva com pelo menos um dia de antecedência.",
+          "image": "imagens/algarve/casa_cinzas.jpg",
+          "schedule": "Reserva obrigatória",
+          "average_price": "20-25 EUR",
+          "location": "Silves"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "districtName": "Viseu",
+  "districtId": 18,
+  "categories": [
+    {
+      "name": "Viseu e Arredores",
+      "icon": "restaurant_menu",
+      "points": [
+        {
+          "id": 1801,
+          "name": "Restaurante O Rabelo",
+          "short_description": "Carne Arouquesa de topo em Cinfães.",
+          "description": "Muito bom e bem servido. A carne arouquesa é o grande destaque deste espaço.",
+          "image": "imagens/viseu/rabelo_cinfaes.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "20 EUR",
+          "location": "Cinfães"
+        },
+        {
+          "id": 1802,
+          "name": "A Palmeira (Bodiosa)",
+          "short_description": "Doses industriais e ambiente divertido.",
+          "description": "Comida boa em doses industriais. Nota: Tem problemas de espera, deve-se ir com tempo e apetite. É um local muito divertido.",
+          "image": "imagens/viseu/palmeira_bodiosa.jpg",
+          "schedule": "Ir com tempo",
+          "average_price": "15-20 EUR",
+          "location": "Bodiosa, Viseu"
+        },
+        {
+          "id": 1803,
+          "name": "Bem Haja",
+          "short_description": "Restaurante regional em Viseu.",
+          "description": "Referência gastronómica na cidade de Viseu.",
+          "image": "imagens/viseu/bem_haja.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "20 EUR",
+          "location": "Viseu"
+        },
+        {
+          "id": 1804,
+          "name": "Mesa de Lemos",
+          "short_description": "Alta gastronomia com Estrela Michelin.",
+          "description": "Restaurante de topo, reconhecido pelo guia Michelin. Experiência brutal e de alta qualidade.",
+          "image": "imagens/viseu/mesa_lemos.jpg",
+          "schedule": "Reserva obrigatória",
+          "average_price": "80 EUR+",
+          "location": "Passos de Silgueiros, Viseu"
+        },
+        {
+          "id": 1805,
+          "name": "Palmeiras",
+          "short_description": "Ambiente engraçado (paga-se o que se quiser).",
+          "description": "Come-se muito e muito bem. O ambiente é muito engraçado e tem o conceito de pagamento livre.",
+          "image": "imagens/viseu/palmeiras.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "Variável",
+          "location": "Viseu"
+        },
+        {
+          "id": 1806,
+          "name": "Quinta da Magaranha",
+          "short_description": "Bons preços junto à Peugeot.",
+          "description": "Restaurante com bons preços. Recomendação: reservar cedo.",
+          "image": "imagens/viseu/magaranha.jpg",
+          "schedule": "Sob reserva",
+          "average_price": "15 EUR",
+          "location": "Viseu"
+        },
+        {
+          "id": 1807,
+          "name": "Casa Blanca / Acapulco",
+          "short_description": "Marisqueira - Terra e Mar.",
+          "description": "Especialistas em marisco e pratos combinados. O Acapulco é idêntico à Casa Blanca, mas mais barato.",
+          "image": "imagens/viseu/casa_blanca.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "25-30 EUR",
+          "location": "Viseu"
+        },
+        {
+          "id": 1808,
+          "name": "Taberna da Milinha",
+          "short_description": "Tapas de excelência.",
+          "description": "Espaço focado em tapas e petiscos de alta qualidade.",
+          "image": "imagens/viseu/milinha.jpg",
+          "schedule": "Jantares",
+          "average_price": "20 EUR",
+          "location": "Viseu"
+        },
+        {
+          "id": 1809,
+          "name": "Taberna Seca Adegas",
+          "short_description": "Taberna típica em Viseu.",
+          "description": "Espaço tradicional para petiscar e beber.",
+          "image": "imagens/viseu/taberna_seca.jpg",
+          "schedule": "Noite",
+          "average_price": "15 EUR",
+          "location": "Viseu"
+        },
+        {
+          "id": 1810,
+          "name": "Tira Teimas",
+          "short_description": "Boas diárias em Santiago.",
+          "description": "Ideal para almoços de diárias rápidas e bem servidas.",
+          "image": "imagens/viseu/tira_teimas.jpg",
+          "schedule": "Almoços",
+          "average_price": "Económico",
+          "location": "Santiago, Viseu"
+        },
+        {
+          "id": 1811,
+          "name": "Quinta do Barreiro",
+          "short_description": "Buffet livre - 'comer até à morte'.",
+          "description": "Sistema de buffet livre com grande variedade. Preço fixo por pessoa.",
+          "image": "imagens/viseu/quinta_barreiro.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "20 EUR",
+          "location": "Couto de Cima, Viseu"
+        },
+        {
+          "id": 1812,
+          "name": "Alma do Bairro",
+          "short_description": "Grelhados e Terra e Mar.",
+          "description": "Localizado junto à Opel de Viseu. Bons grelhados e pratos mistos.",
+          "image": "imagens/viseu/alma_bairro.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "20 EUR",
+          "location": "Viseu"
+        },
+        {
+          "id": 1813,
+          "name": "O Capa",
+          "short_description": "Diárias bem servidas e baratas.",
+          "description": "Excelente relação qualidade-preço para refeições diárias.",
+          "image": "imagens/viseu/capa.jpg",
+          "schedule": "Almoços",
+          "average_price": "Económico",
+          "location": "Viseu"
+        },
+        {
+          "id": 1814,
+          "name": "Joaninha",
+          "short_description": "Diárias fartas e baratas.",
+          "description": "Muito bem servido. Nota: Não tem multibanco.",
+          "image": "imagens/viseu/joaninha.jpg",
+          "schedule": "Almoços",
+          "average_price": "Económico",
+          "location": "Viseu"
+        },
+        {
+          "id": 1815,
+          "name": "Quinta da Tia Augusta",
+          "short_description": "O famoso Cozido no Pão.",
+          "description": "Referência absoluta para comer o cozido servido dentro do pão. Reserva obrigatória.",
+          "image": "imagens/viseu/tia_augusta.jpg",
+          "schedule": "Reserva obrigatória",
+          "average_price": "25 EUR",
+          "location": "Viseu"
+        },
+        {
+          "id": 1850,
+          "name": "Somos Aldeia",
+          "short_description": "Boas diárias em Castro Daire.",
+          "description": "Opção segura e recomendada para almoços diários em Castro Daire.",
+          "image": "imagens/viseu/somos_aldeia.jpg",
+          "schedule": "Almoços",
+          "average_price": "Económico",
+          "location": "Castro Daire"
+        },
+        {
+          "id": 1851,
+          "name": "Taberna do Lavrador",
+          "short_description": "Cozinha tradicional na zona de Vouzela.",
+          "description": "Espaço típico localizado na zona de Cambra/Vouzela.",
+          "image": "imagens/viseu/lavrador_vouzela.jpg",
+          "schedule": "Sob consulta",
+          "average_price": "15-20 EUR",
+          "location": "Cambra, Vouzela"
+        },
+        {
+          "id": 1852,
+          "name": "Eira dos Sabores",
+          "short_description": "Especialista em Vitela Assada.",
+          "description": "Um dos melhores locais para provar a famosa vitela assada da região de Vouzela.",
+          "image": "imagens/viseu/eira_sabores.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "20 EUR",
+          "location": "Vouzela"
+        },
+        {
+          "id": 1853,
+          "name": "Café Amizade",
+          "short_description": "Famoso pela feijoada em Cambra.",
+          "description": "Ponto de paragem em Cambra para quem aprecia uma boa feijoada.",
+          "image": "imagens/viseu/cafe_amizade.jpg",
+          "schedule": "Sob consulta",
+          "average_price": "Económico",
+          "location": "Cambra, Vouzela"
+        },
+        {
+          "id": 1854,
+          "name": "Restaurante O Manjar do Pau",
+          "short_description": "Boa feijoada em Vouzela.",
+          "description": "Restaurante referenciado pela qualidade da sua feijoada regional.",
+          "image": "imagens/viseu/manjar_pau.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "15-20 EUR",
+          "location": "Vouzela"
+        },
+        {
+          "id": 1860,
+          "name": "Quinta da Cavada",
+          "short_description": "Espaço de restauração em Vouzela.",
+          "description": "Ponto de referência gastronómico na região de Vouzela, focado em cozinha regional.",
+          "image": "imagens/viseu/quinta_cavada.jpg",
+          "schedule": "Sob consulta",
+          "average_price": "Preço médio",
+          "location": "Vouzela"
+        },
+        {
+          "id": 1861,
+          "name": "Café Bombas (Avia Cajadães)",
+          "short_description": "Ponto de paragem em Cajadães.",
+          "description": "Localizado nas bombas da Avia em Cajadães, é um ponto de apoio e restauração rápida na zona de Vouzela.",
+          "image": "imagens/viseu/cafe_bombas.jpg",
+          "schedule": "Diário",
+          "average_price": "Económico",
+          "location": "Cajadães, Vouzela"
+        }
+      ]
+    }
+  ]
+}

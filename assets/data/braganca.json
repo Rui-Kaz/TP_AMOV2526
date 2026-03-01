@@ -1,0 +1,42 @@
+{
+  "districtName": "Bragança",
+  "districtId": 4,
+  "categories": [
+    {
+      "name": "Bragança",
+      "icon": "restaurant",
+      "points": [
+        {
+          "id": 4001,
+          "name": "O Abel (Gimonde)",
+          "short_description": "A melhor posta da região.",
+          "description": "Localizado em Gimonde, é uma paragem obrigatória para quem procura a autêntica posta transmontana de elevada qualidade.",
+          "image": "imagens/braganca/o_abel.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "20-25 EUR",
+          "location": "Gimonde, Bragança"
+        },
+        {
+          "id": 4002,
+          "name": "Enfarta Brutos",
+          "short_description": "Comida super caseira em grandes quantidades.",
+          "description": "Restaurante em Vinhais focado na quantidade e no ambiente rústico. Nota: Estilo muito caseiro, mas focado mais no volume do que na sofisticação da qualidade.",
+          "image": "imagens/braganca/enfarta_brutos.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "15 EUR",
+          "location": "Vinhais"
+        },
+        {
+          "id": 4003,
+          "name": "Real Domus",
+          "short_description": "Menu completo e variado em Macedo.",
+          "description": "Restaurante muito bem servido com grande variedade de pratos. Oferece menus completos com excelente relação qualidade-preço.",
+          "image": "imagens/braganca/real_domus.jpg",
+          "schedule": "Almoço e Jantar",
+          "average_price": "15 EUR",
+          "location": "Macedo de Cavaleiros"
+        }
+      ]
+    }
+  ]
+}

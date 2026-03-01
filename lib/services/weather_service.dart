@@ -37,7 +37,16 @@ class WeatherService {
     return Icons.help_outline;
   }
 
-  // Metodo auxiliar para obter a descrição do tempo
+  static String getWeatherDescriptionKey(int code) {
+    if (code == 1) return 'clearSky';
+    if (code >= 2 && code <= 5) return 'cloudy';
+    if (code >= 6 && code <= 15) return 'rain';
+    if (code >= 19 && code <= 23) return 'snow';
+    if (code >= 24 && code <= 27) return 'thunder';
+    return 'unavailable';
+  }
+
+  /// Fallback non-localized description
   static String getWeatherDescription(int code) {
     if (code == 1) return 'Céu limpo';
     if (code >= 2 && code <= 5) return 'Nublado';
@@ -47,7 +56,7 @@ class WeatherService {
     return 'Indisponível';
   }
 
-// Para as cores dos icones
+  // Para as cores dos icones
   static Color getWeatherColor(int code) {
     if (code == 1) return Colors.amber; // Céu limpo - Amarelo
     if (code >= 2 && code <= 5) return Colors.grey; // Nublado - Cinza
