@@ -27,13 +27,10 @@ class _AboutScreenState extends State<AboutScreen> {
 
   Future<void> _sendEmail() async {
     final l10n = AppLocalizations.of(context)!;
-    final Uri emailUri = Uri(
-      scheme: 'mailto',
-      path: 'rui.casaca@gmail.com',
-      queryParameters: {
-        'subject': l10n.emailSubject,
-        'body': l10n.emailBody,
-      },
+    final String subject = Uri.encodeComponent(l10n.emailSubject);
+    final String body = Uri.encodeComponent(l10n.emailBody);
+    final Uri emailUri = Uri.parse(
+      'mailto:rui.casaca@gmail.com?subject=$subject&body=$body',
     );
 
     try {
@@ -144,7 +141,7 @@ class _AboutScreenState extends State<AboutScreen> {
               ),
               const SizedBox(height: 4),
               Text(
-                '${l10n.author}: Developer',
+                '${l10n.author}: Rui Casaca',
                 style: TextStyle(
                   fontSize: 14,
                   color: Colors.grey[500],
